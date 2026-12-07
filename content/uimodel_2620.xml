@@ -1,5 +1,5 @@
 <?xml version="1.0" encoding="UTF-8" standalone="yes"?>
-<WebUIModel adoev="2026" csempeMod="MENU" id="2620" info="Bevallás a biztosítási adóról, a biztosítási pótadóelőlegről, a biztosítási pótadó-elszámolásról" mainDocumentId="2620" major="2" minor="0" mukodesiMod="NORMAL" name="2620" templateType="single" tipus="BEVALLAS" webDefaultLength="4" webInfo="Bevallás a biztosítási adóról, a biztosítási pótadóelőlegről, a biztosítási pótadó-elszámolásról" webName="2620" webOnell="false">
+<WebUIModel adoev="2026" csempeMod="MENU" id="2620" info="Bevallás a biztosítási adóról, a biztosítási pótadóelőlegről, a biztosítási pótadó-elszámolásról" mainDocumentId="2620" major="3" minor="0" mukodesiMod="NORMAL" name="2620" templateType="single" tipus="BEVALLAS" webDefaultLength="4" webInfo="Bevallás a biztosítási adóról, a biztosítási pótadóelőlegről, a biztosítási pótadó-elszámolásról" webName="2620" webOnell="false">
     <Form id="2620" name="2620" webDefaultLength="4" webInfo="Bevallás a biztosítási adóról, a biztosítási pótadóelőlegről, a biztosítási pótadó-elszámolásról" webName="2620">
         <Assistants>
             <AssistantItem id="ROOT_ASSISTANTITEM" leaf="false" name="Mezők hozzáadása" pos="0"/>
@@ -660,29 +660,72 @@
         </Message>
         <Message id="2" msgLevel="warning">
             <CalcId>476</CalcId>
+            <CalcId>100001</CalcId>
+            <CalcId>100002</CalcId>
+            <CalcId>100003</CalcId>
+            <CalcId>100004</CalcId>
+            <CalcId>100005</CalcId>
+            <CalcId>100006</CalcId>
+            <CalcId>100007</CalcId>
+            <CalcId>100008</CalcId>
+            <CalcId>100009</CalcId>
+            <CalcId>100010</CalcId>
+            <CalcId>100011</CalcId>
+            <CalcId>100012</CalcId>
             <CalcId>424</CalcId>
             <CalcId>368</CalcId>
             <Msg>A Biztosítási adó menü / A Biztosítási adó alapja (biztosítási díj) / Casco biztosítási szolgáltatás esetén mezőt kötelező kitölteni, abban az esetben is, ha értéke nulla. Negatív szám esetén használja a  "-" jelet a szám előtt. (Hibakód=&lt;M038&gt;)</Msg>
         </Message>
         <Message id="3" msgLevel="warning">
             <CalcId>280</CalcId>
+            <CalcId>506</CalcId>
             <CalcId>93</CalcId>
             <Msg>Ha az Azonosító adatok menü / Bevallás jellemzői, javítás (helyesbítés, önellenőrzés) jelölése / Bevallás jellege mező nem önellenőrzés/ismételt önellenőrzés (O), akkor az önellenőrzés mezőt nem lehet kitölteni. (Hibakód=&lt;M046&gt;)</Msg>
         </Message>
         <Message id="4" msgLevel="warning">
             <CalcId>474</CalcId>
+            <CalcId>100013</CalcId>
+            <CalcId>100014</CalcId>
+            <CalcId>100015</CalcId>
+            <CalcId>100016</CalcId>
+            <CalcId>100017</CalcId>
+            <CalcId>100018</CalcId>
+            <CalcId>100019</CalcId>
+            <CalcId>100020</CalcId>
+            <CalcId>100021</CalcId>
+            <CalcId>100022</CalcId>
             <CalcId>423</CalcId>
             <CalcId>422</CalcId>
             <Msg>A Bevallás jellemzői, javítás (helyesbítés, önellenőrzés) jelölése mezőcsoportban jelölt a "A bevallást a biztosítási pótadóelőlegről nyújtom be" mező. A Biztosítási pótadóelőleg (az adóév tizenkettedik hónap 10. napjáig) menü / A Biztosítási pótadóelőleg alapja / A Bizta tv. szerinti biztosítási szolgáltatás (casco, vagyon- és balesetbiztosítás, kötelező gépjármű-felelősségbiztosítás szolgáltatás) nyújtásából származó biztosítási díj összege mezőt kötelező kitölteni, abban az esetben is, ha értéke nulla. Negatív szám esetén használja a  "-" jelet a szám előtt.  (Hibakód=&lt;M170&gt;)</Msg>
         </Message>
         <Message id="5" msgLevel="warning">
             <CalcId>475</CalcId>
+            <CalcId>100023</CalcId>
+            <CalcId>100024</CalcId>
+            <CalcId>100025</CalcId>
+            <CalcId>100026</CalcId>
+            <CalcId>100027</CalcId>
+            <CalcId>100028</CalcId>
+            <CalcId>100029</CalcId>
+            <CalcId>100030</CalcId>
+            <CalcId>100031</CalcId>
+            <CalcId>100032</CalcId>
+            <CalcId>100033</CalcId>
+            <CalcId>100034</CalcId>
             <CalcId>444</CalcId>
             <CalcId>443</CalcId>
             <Msg>A Biztosítási pótadó-elszámolás (az adóévet követő első és hetedik hónap utolsó napjáig) menü / A Biztosítási pótadó alapja / A Bizta tv. szerinti biztosítási szolgáltatás (casco, vagyon- és balesetbiztosítás, kötelező gépjármű-felelősségbiztosítás szolgáltatás) nyújtásából származó biztosítási díj összege mezőt kötelező kitölteni, abban az esetben is, ha értéke nulla. Negatív szám esetén használja a  "-" jelet a szám előtt.  (Hibakód=&lt;M184&gt;)</Msg>
         </Message>
         <Message id="6" msgLevel="warning">
             <CalcId>477</CalcId>
+            <CalcId>100035</CalcId>
+            <CalcId>100036</CalcId>
+            <CalcId>100037</CalcId>
+            <CalcId>100038</CalcId>
+            <CalcId>100039</CalcId>
+            <CalcId>100040</CalcId>
+            <CalcId>100041</CalcId>
+            <CalcId>100042</CalcId>
             <CalcId>472</CalcId>
             <CalcId>496</CalcId>
             <CalcId>497</CalcId>
@@ -708,9 +751,9 @@
             <Msg>A Biztosítási pótadó-elszámolás (az adóévet követő első és hetedik hónap utolsó napjáig) mezőcsoport "Az adóév tizenkettedik hónap 10. napjáig bevallott pótadóelőleg összege" mezőt kötelező kitölteni, abban az esetben is, ha értéke nulla. (Hibakód=&lt;M209&gt;)</Msg>
         </Message>
         <Message id="11" msgLevel="error">
-            <CalcId>100001</CalcId>
-            <CalcId>100002</CalcId>
-            <CalcId>100003</CalcId>
+            <CalcId>100043</CalcId>
+            <CalcId>100044</CalcId>
+            <CalcId>100045</CalcId>
             <Msg>[Nyomtatvány] Verziokontroll=1</Msg>
         </Message>
         <Message id="12" msgLevel="fatalerror">
@@ -1195,15 +1238,15 @@
             <Msg>A biztosítási pótadó csökkentő tételeinek levezetése (Benyújtandó az állami adó- és vámhatósághoz a pótadóelőleg és pótadóelszámoló bevallásokkal egyidejűleg) mezőcsoport / A biztosítási pótadó csökkentő tételeinek levezetése / Az állampapír állomány névérték-növekményének 60 százaléka mező értéke "A biztosító állampapír állományának változása" elnevezésű mező értékének 60 %-a. Az 5. sor adatát ezer forintra kerekítve kell megadni. (Hibakód=&lt;M227&gt;)</Msg>
         </Message>
         <Message id="129" msgLevel="warning">
-            <CalcId>100009</CalcId>
-            <CalcId>100010</CalcId>
-            <CalcId>100011</CalcId>
-            <CalcId>100012</CalcId>
-            <CalcId>100004</CalcId>
-            <CalcId>100007</CalcId>
-            <CalcId>100008</CalcId>
-            <CalcId>100005</CalcId>
-            <CalcId>100006</CalcId>
+            <CalcId>100051</CalcId>
+            <CalcId>100052</CalcId>
+            <CalcId>100053</CalcId>
+            <CalcId>100054</CalcId>
+            <CalcId>100046</CalcId>
+            <CalcId>100049</CalcId>
+            <CalcId>100050</CalcId>
+            <CalcId>100047</CalcId>
+            <CalcId>100048</CalcId>
             <Msg>Ellenőrizze, hogy valóban ezer forintban adta meg az adatot! (Hibakód=&lt;m005&gt;)</Msg>
         </Message>
         <SearchFieldGroupId>120002</SearchFieldGroupId>
