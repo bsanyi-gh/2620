@@ -1,0 +1,1263 @@
+<?xml version="1.0" encoding="UTF-8" standalone="yes"?>
+<WebUIModel adoev="2026" csempeMod="MENU" id="2620" info="Bevallás a biztosítási adóról, a biztosítási pótadóelőlegről, a biztosítási pótadó-elszámolásról" mainDocumentId="2620" major="2" minor="0" mukodesiMod="NORMAL" name="2620" templateType="single" tipus="BEVALLAS" webDefaultLength="4" webInfo="Bevallás a biztosítási adóról, a biztosítási pótadóelőlegről, a biztosítási pótadó-elszámolásról" webName="2620" webOnell="false">
+    <Form id="2620" name="2620" webDefaultLength="4" webInfo="Bevallás a biztosítási adóról, a biztosítási pótadóelőlegről, a biztosítási pótadó-elszámolásról" webName="2620">
+        <Assistants>
+            <AssistantItem id="ROOT_ASSISTANTITEM" leaf="false" name="Mezők hozzáadása" pos="0"/>
+            <TileAssistants/>
+        </Assistants>
+        <Attachements>
+            <ATCSIZES size="0MB" sum_size="0MB" rsize="2147483647" rsum_size="2147483647"/>
+        </Attachements>
+        <BalanceData adonem="200" fid="0A0001A003A" msg="befizetendő"/>
+        <BalanceData adonem="200" fid="0A0001A004A" msg="visszaigényelhető"/>
+        <BalanceData adonem="215" fid="0A0001A005A" msg="befizetendő"/>
+        <BalanceData adonem="215" fid="0A0001A006A" msg="visszaigényelhető"/>
+        <FieldGroup defaultGroup="true" index="0" maxCount="0" toggleSwitch="false" type="SIMPLE" visualType="open" webHelp="G_120002.html" fgroupType="NORMAL" id="120002" name="Adózó adatai" wId="FG1">
+            <Fid>0A0001C001A</Fid>
+            <Fid>0A0001C003A</Fid>
+            <Fid>0A0001C004A</Fid>
+            <Layout type="GROUP" wId="FG1_G1">
+                <Layout type="INLINE" wId="FG1_G1_I1">
+                    <Layout fixGrid="false" grid="3" type="INLINE_GROUP" wId="FG1_G1_I1_IG1">
+                        <Field id="0A0001C001A" label="Adózó adószáma" labelPosition="TOP" mandatory="false" readonly="false" searcher="false" type="TEXT" vid="adoszam" webLength="3" wId="FG1_G1_I1_IG1_F1" calculated="false" default="false" help="D_26830.html" irids="3" mask="########-#-##" maxLength="13" metaType="1"/>
+                    </Layout>
+                    <Layout fixGrid="false" grid="3" type="INLINE_GROUP" wId="FG1_G1_I1_IG2">
+                        <Field id="0A0001C003A" label="Jogelőd adószáma" labelPosition="TOP" mandatory="false" readonly="false" searcher="false" type="TEXT" vid="jogelod_adoszam" webLength="3" wId="FG1_G1_I1_IG2_F1" calculated="false" default="false" help="D_26831.html" irids="3" mask="########-#-##" maxLength="13" metaType="1"/>
+                    </Layout>
+                </Layout>
+            </Layout>
+            <Layout type="GROUP" wId="FG1_G2">
+                <Layout grid="10" longLabel="false" type="VERTICAL" wId="FG1_G2_V1">
+                    <Field id="0A0001C004A" label="Adózó / cég neve" labelPosition="TOP" mandatory="false" readonly="false" searcher="false" type="TEXT" vid="nev" webLength="10" wId="FG1_G2_V1_F1" calculated="false" default="false" help="D_23602.html" irids="8" maxLength="80" metaType="1"/>
+                </Layout>
+            </Layout>
+        </FieldGroup>
+        <FieldGroup defaultGroup="false" index="1" maxCount="0" toggleSwitch="false" type="SIMPLE" webHelp="G_120003.html" fgroupType="NORMAL" id="120003" name="Ügyintéző adatai" wId="FG2">
+            <Fid>0A0001C005A</Fid>
+            <Fid>0A0001C006A</Fid>
+            <Layout type="GROUP" wId="FG2_G1">
+                <Layout type="INLINE" wId="FG2_G1_I1">
+                    <Layout fixGrid="false" grid="9" type="INLINE_GROUP" wId="FG2_G1_I1_IG1">
+                        <Field id="0A0001C005A" label="Neve" labelPosition="TOP" mandatory="false" readonly="false" searcher="false" type="TEXT" vid="ugyintezo_neve" webLength="9" wId="FG2_G1_I1_IG1_F1" calculated="false" default="false" help="D_23608.html" irids="8" maxLength="80" metaType="1"/>
+                    </Layout>
+                    <Layout fixGrid="false" grid="3" type="INLINE_GROUP" wId="FG2_G1_I1_IG2">
+                        <Field id="0A0001C006A" label="Telefonszáma" labelPosition="TOP" mandatory="false" readonly="false" searcher="false" type="TEXT" vid="ugyintezo_telefonszama" webLength="3" wId="FG2_G1_I1_IG2_F1" calculated="false" default="false" help="D_23610.html" irids="8" maxLength="40" metaType="1"/>
+                    </Layout>
+                </Layout>
+            </Layout>
+        </FieldGroup>
+        <FieldGroup defaultGroup="true" index="2" maxCount="0" toggleSwitch="false" type="SIMPLE" visualType="open" webHelp="G_120038.html" fgroupType="NORMAL" id="120038" name="Bevallás jellemzői, javítás (helyesbítés, önellenőrzés) jelölése" wId="FG3">
+            <Fid>0A0001D001A</Fid>
+            <Fid>0A0001D002A</Fid>
+            <Fid>0A0001D003A</Fid>
+            <Fid>0A0001D004A</Fid>
+            <Fid>0A0001D005A</Fid>
+            <Fid>0A0001D006A</Fid>
+            <Fid>0A0001C002A</Fid>
+            <Fid>0A0001E001A</Fid>
+            <Fid>0A0001E002A</Fid>
+            <Fid>0A0001E003A</Fid>
+            <Fid>0A0001E004A</Fid>
+            <Fid>0A0001E005A</Fid>
+            <Layout type="HORIZONTAL" wId="FG3_H1">
+                <Field id="0A0001D001A" label="A bevallást a biztosítási adóról nyújtom be" labelPosition="LEFT" mandatory="false" readonly="false" searcher="false" type="CHECKBOX" vid="biztositasi_ado" webLength="4" wId="FG3_H1_F1" calculated="false" default="false" help="D_41310.html" irids="9" metaType="4"/>
+            </Layout>
+            <Layout type="HORIZONTAL" wId="FG3_H2">
+                <Field id="0A0001D002A" label="A bevallást a biztosítási pótadóelőlegről az adóév tizenkettedik hónap 10. napjáig nyújtom be" labelPosition="LEFT" mandatory="false" readonly="false" searcher="false" type="CHECKBOX" vid="biztositasi_potadoeloleg" webLength="4" wId="FG3_H2_F1" calculated="false" default="false" help="D_41311.html" irids="9" metaType="4"/>
+            </Layout>
+            <Layout type="HORIZONTAL" wId="FG3_H3">
+                <Field id="0A0001D003A" label="A bevallást a 2026. évi biztosítási pótadó csökkentéséről nyújtom be" labelPosition="LEFT" mandatory="false" readonly="false" searcher="false" type="CHECKBOX" vid="biztositasi_potado_csokkentes" webLength="4" wId="FG3_H3_F1" calculated="false" default="false" irids="9" metaType="4"/>
+            </Layout>
+            <Layout type="HORIZONTAL" wId="FG3_H4">
+                <Field id="0A0001D004A" label="A bevallást a biztosítási pótadó-elszámolásról nyújtom be" labelPosition="LEFT" mandatory="false" readonly="false" searcher="false" type="CHECKBOX" vid="biztositasi_potado_elszamolas" webLength="4" wId="FG3_H4_F1" calculated="false" default="false" help="D_41357.html" irids="9" metaType="4"/>
+            </Layout>
+            <Layout type="HORIZONTAL" wId="FG3_H5">
+                <Field id="0A0001D005A" label="                  az adóévet követő első hónap utolsó napjáig" labelPosition="LEFT" mandatory="false" readonly="false" searcher="false" type="CHECKBOX" vid="jan31" webLength="4" wId="FG3_H5_F1" calculated="false" default="false" irids="9" metaType="4"/>
+            </Layout>
+            <Layout type="HORIZONTAL" wId="FG3_H6">
+                <Field id="0A0001D006A" label="                  az adóévet követő hetedik hónap utolsó napjáig" labelPosition="LEFT" mandatory="false" readonly="false" searcher="false" type="CHECKBOX" vid="júl31" webLength="4" wId="FG3_H6_F1" calculated="false" default="false" irids="9" metaType="4"/>
+            </Layout>
+            <Layout type="GROUP" wId="FG3_G7">
+                <Layout type="INLINE" wId="FG3_G7_I1">
+                    <Layout fixGrid="false" grid="4" type="INLINE_GROUP" wId="FG3_G7_I1_IG1">
+                        <Field id="0A0001C002A" label="Hibásnak minősített bevallás vonalkódja" labelPosition="TOP" mandatory="false" readonly="false" searcher="false" type="TEXT" vid="vonalkod" webLength="4" wId="FG3_G7_I1_IG1_F1" calculated="false" default="false" help="D_23600.html" irids="3" mask="##########" maxLength="10" metaType="1"/>
+                    </Layout>
+                </Layout>
+            </Layout>
+            <Layout label="Bevallás" type="SUBTITLE" wId="FG3_ST8">
+                <Layout type="GROUP" wId="FG3_ST8_G1">
+                    <Layout type="INLINE" wId="FG3_ST8_G1_I1">
+                        <Layout fixGrid="false" grid="3" type="INLINE_GROUP" wId="FG3_ST8_G1_I1_IG1">
+                            <Field id="0A0001E001A" label="Időszak kezdete" labelPosition="TOP" mandatory="false" readonly="false" searcher="false" type="DATE" vid="bevtol" webLength="3" wId="FG3_ST8_G1_I1_IG1_F1" calculated="false" default="false" help="D_777.html" irids="3" mask="2026.##.##-" maxLength="8" metaType="2"/>
+                        </Layout>
+                        <Layout fixGrid="false" grid="1" type="INLINE_GROUP">
+                            <Field id="120040" mandatory="false" readonly="false" searcher="false" separatorType="LABEL" separatorValue="-" style="" type="SEPARATOR" webLength="1" calculated="false" default="false" irids="0" metaType="0"/>
+                        </Layout>
+                        <Layout fixGrid="false" grid="3" type="INLINE_GROUP" wId="FG3_ST8_G1_I1_IG3">
+                            <Field id="0A0001E002A" label="Időszak vége" labelPosition="TOP" mandatory="false" readonly="false" searcher="false" type="DATE" vid="bevig" webLength="3" wId="FG3_ST8_G1_I1_IG3_F1" calculated="false" default="false" help="D_778.html" irids="3" mask="2026.##.##" maxLength="8" metaType="2"/>
+                        </Layout>
+                    </Layout>
+                </Layout>
+            </Layout>
+            <Layout type="GROUP" wId="FG3_G9">
+                <Layout type="INLINE" wId="FG3_G9_I1">
+                    <Layout fixGrid="false" grid="2" type="INLINE_GROUP" wId="FG3_G9_I1_IG1">
+                        <Field id="0A0001E003A" label="Jellege" labelPosition="TOP" mandatory="false" readonly="false" searcher="false" type="COMBOBOX" vid="bevallas_jelleg" webLength="2" wId="FG3_G9_I1_IG1_F1" calculated="false" default="false" dynList="false" help="D_25382.html" irids="1" maxLength="1" metaType="1" validation="true" valuesListIndex="1"/>
+                    </Layout>
+                    <Layout fixGrid="false" grid="2" type="INLINE_GROUP" wId="FG3_G9_I1_IG2">
+                        <Field id="0A0001E004A" label="Típusa" labelPosition="TOP" mandatory="false" readonly="false" searcher="false" type="COMBOBOX" vid="bevallas_tipus" webLength="2" wId="FG3_G9_I1_IG2_F1" calculated="false" default="false" dynList="false" help="D_25383.html" irids="1" maxLength="1" metaType="1" validation="true" valuesListIndex="2"/>
+                    </Layout>
+                    <Layout fixGrid="false" grid="2" type="INLINE_GROUP" wId="FG3_G9_I1_IG3">
+                        <Field id="0A0001E005A" label="Fajtája" labelPosition="TOP" mandatory="false" readonly="false" searcher="false" type="COMBOBOX" vid="bevallas_fajta" webLength="2" wId="FG3_G9_I1_IG3_F1" calculated="false" default="false" dynList="false" help="D_26857.html" irids="3" maxLength="1" metaType="2" validation="true" valuesListIndex="3"/>
+                    </Layout>
+                </Layout>
+            </Layout>
+        </FieldGroup>
+        <FieldGroup defaultGroup="false" index="3" maxCount="0" toggleSwitch="false" type="SIMPLE" webHelp="G_120009.html" fgroupType="NORMAL" id="120009" name="A bevallásban érintett biztosítási szolgáltatások tételszáma összesen" wId="FG4">
+            <Fid>0A0001F001A</Fid>
+            <Fid>0A0001F002A</Fid>
+            <Fid>0A0001F003A</Fid>
+            <Fid>0A0001F004A</Fid>
+            <Fid>0A0001F005A</Fid>
+            <Layout grid="3" longLabel="false" type="VERTICAL" wId="FG4_V1">
+                <Field id="0A0001F001A" label="Casco biztosítás" labelPosition="TOP" mandatory="false" readonly="false" searcher="false" type="TEXT" vid="casco_db" webLength="3" wId="FG4_V1_F1" calculated="false" default="false" help="D_26859.html" irids="3" mask="############" maxLength="12" metaType="2"/>
+            </Layout>
+            <Layout grid="3" longLabel="false" type="VERTICAL" wId="FG4_V2">
+                <Field id="0A0001F002A" label="Vagyon- és balesetbiztosítás" labelPosition="TOP" mandatory="false" readonly="false" searcher="false" type="TEXT" vid="vagyon_db" webLength="3" wId="FG4_V2_F1" calculated="false" default="false" help="D_127.html" irids="3" mask="############" maxLength="12" metaType="2"/>
+            </Layout>
+            <Layout grid="3" longLabel="false" type="VERTICAL" wId="FG4_V3">
+                <Field id="0A0001F003A" label="Kötelező gépjármű-felelősségbiztosítás" labelPosition="TOP" mandatory="false" readonly="false" searcher="false" type="TEXT" vid="kgfb_db" webLength="3" wId="FG4_V3_F1" calculated="false" default="false" help="D_41290.html" irids="3" mask="############" maxLength="12" metaType="2"/>
+            </Layout>
+            <Layout grid="3" longLabel="false" type="VERTICAL" wId="FG4_V4">
+                <Field id="0A0001F004A" label="A bevallásban érintett biztosítási szolgáltatások  tételszáma" labelPosition="TOP" mandatory="false" readonly="false" searcher="false" type="TEXT" vid="tetel_db" webLength="3" wId="FG4_V4_F1" calculated="true" default="false" irids="3" mask="##############" maxLength="14" metaType="2"/>
+            </Layout>
+            <Layout type="HORIZONTAL" wId="FG4_H5">
+                <Field id="0A0001F005A" label="2025-ben a Biztosítási adóról szóló 2012. évi CII. törvény szerinti összesített adóalap a 20 milliárd forintot elérte" labelPosition="LEFT" mandatory="false" readonly="false" searcher="false" type="COMBOBOX" vid="20milliardot_elerte" webLength="2" wId="FG4_H5_F1" calculated="false" default="false" dynList="false" help="D_41378.html" irids="8" maxLength="1" metaType="1" validation="true" valuesListIndex="4"/>
+            </Layout>
+        </FieldGroup>
+        <FieldGroup defaultGroup="false" index="4" maxCount="0" toggleSwitch="false" type="SIMPLE" webHelp="G_120015.html" fgroupType="NORMAL" id="120015" name="A biztosítási adó alapja (biztosítási díj)" wId="FG5">
+            <Fid>0B0001C0001BA</Fid>
+            <Fid>0B0001C0002BA</Fid>
+            <Fid>0B0001C0003BA</Fid>
+            <Fid>0B0001C0004BA</Fid>
+            <Layout label="1. Casco biztosítási szolgáltatás esetén " type="SUBTITLE" wId="FG5_ST1">
+                <Layout grid="4" longLabel="false" type="VERTICAL" wId="FG5_ST1_V1">
+                    <Field ariaText="1. Casco biztosítási szolgáltatás esetén " id="0B0001C0001BA" label="" mandatory="false" readonly="false" searcher="false" type="TEXT" vid="[01]B1" webLength="4" wId="FG5_ST1_V1_F1" calculated="false" default="false" irids="10" mask="!forint" maxLength="12" metaType="2"/>
+                </Layout>
+            </Layout>
+            <Layout label="2. Vagyon- és balesetbiztosítási szolgáltatás esetén" type="SUBTITLE" wId="FG5_ST2">
+                <Layout grid="4" longLabel="false" type="VERTICAL" wId="FG5_ST2_V1">
+                    <Field ariaText="2. Vagyon- és balesetbiztosítási szolgáltatás esetén" id="0B0001C0002BA" label="" mandatory="false" readonly="false" searcher="false" type="TEXT" vid="[01]B2" webLength="4" wId="FG5_ST2_V1_F1" calculated="false" default="false" irids="10" mask="!forint" maxLength="12" metaType="2"/>
+                </Layout>
+            </Layout>
+            <Layout label="3. Adó alapja összesen casco-, vagyon- és balesetbiztosítási szolgáltatás esetén" type="SUBTITLE" wId="FG5_ST3">
+                <Layout grid="4" longLabel="false" type="VERTICAL" wId="FG5_ST3_V1">
+                    <Field ariaText="3. Adó alapja összesen casco-, vagyon- és balesetbiztosítási szolgáltatás esetén" id="0B0001C0003BA" label="" mandatory="false" readonly="false" searcher="false" type="TEXT" vid="[01]B3" webLength="4" wId="FG5_ST3_V1_F1" calculated="true" default="false" irids="10" mask="!forint" maxLength="13" metaType="2"/>
+                </Layout>
+            </Layout>
+            <Layout label="4. Kötelező gépjármű-felelősségbiztosítási szolgáltatás esetén" type="SUBTITLE" wId="FG5_ST4">
+                <Layout grid="4" longLabel="false" type="VERTICAL" wId="FG5_ST4_V1">
+                    <Field ariaText="4. Kötelező gépjármű-felelősségbiztosítási szolgáltatás esetén" id="0B0001C0004BA" label="" mandatory="false" readonly="false" searcher="false" type="TEXT" vid="[01]B4" webLength="4" wId="FG5_ST4_V1_F1" calculated="false" default="false" irids="10" mask="!forint" maxLength="12" metaType="2"/>
+                </Layout>
+            </Layout>
+        </FieldGroup>
+        <FieldGroup defaultGroup="false" index="5" maxCount="0" toggleSwitch="false" type="SIMPLE" webHelp="G_120016.html" fgroupType="NORMAL" id="120016" name="Az adó mértéke" wId="FG6">
+            <Fid>0B0001D0011BA</Fid>
+            <Fid>0B0001D0012BA</Fid>
+            <Fid>0B0001D0013BA</Fid>
+            <Fid>0B0001D0014BA</Fid>
+            <Fid>0B0001D0015BA</Fid>
+            <Fid>0B0001D0016BA</Fid>
+            <Fid>0B0001D0017BA</Fid>
+            <Fid>0B0001D0018BA</Fid>
+            <Layout label="11. Casco biztosítási szolgáltatás esetén az adóalap 3,75%-a" type="SUBTITLE" wId="FG6_ST1">
+                <Layout type="GROUP" wId="FG6_ST1_G1">
+                    <Layout type="INLINE" wId="FG6_ST1_G1_I1">
+                        <Layout fixGrid="false" grid="4" type="INLINE_GROUP" wId="FG6_ST1_G1_I1_IG1">
+                            <Field ariaText="11. Casco biztosítási szolgáltatás esetén az adóalap 3,75%-a" id="0B0001D0011BA" label="" mandatory="false" readonly="false" searcher="false" type="TEXT" vid="[01]B11" webLength="4" wId="FG6_ST1_G1_I1_IG1_F1" calculated="true" default="false" help="D_129.html" irids="10" mask="!forint" maxLength="12" metaType="2"/>
+                        </Layout>
+                    </Layout>
+                </Layout>
+            </Layout>
+            <Layout label="12. Casco biztosítási szolgáltatás esetén az adóalap 7,5%-a" type="SUBTITLE" wId="FG6_ST2">
+                <Layout type="GROUP" wId="FG6_ST2_G1">
+                    <Layout type="INLINE" wId="FG6_ST2_G1_I1">
+                        <Layout fixGrid="false" grid="4" type="INLINE_GROUP" wId="FG6_ST2_G1_I1_IG1">
+                            <Field ariaText="12. Casco biztosítási szolgáltatás esetén az adóalap 7,5%-a" id="0B0001D0012BA" label="" mandatory="false" readonly="false" searcher="false" type="TEXT" vid="[01]B12" webLength="4" wId="FG6_ST2_G1_I1_IG1_F1" calculated="true" default="false" help="D_130.html" irids="10" mask="!forint" maxLength="12" metaType="2"/>
+                        </Layout>
+                    </Layout>
+                </Layout>
+            </Layout>
+            <Layout label="13. Casco biztosítási szolgáltatás esetén az adóalap 15%-a " type="SUBTITLE" wId="FG6_ST3">
+                <Layout type="GROUP" wId="FG6_ST3_G1">
+                    <Layout type="INLINE" wId="FG6_ST3_G1_I1">
+                        <Layout fixGrid="false" grid="4" type="INLINE_GROUP" wId="FG6_ST3_G1_I1_IG1">
+                            <Field ariaText="13. Casco biztosítási szolgáltatás esetén az adóalap 15%-a " id="0B0001D0013BA" label="" mandatory="false" readonly="false" searcher="false" type="TEXT" vid="[01]B13" webLength="4" wId="FG6_ST3_G1_I1_IG1_F1" calculated="true" default="false" help="D_27297.html" irids="10" mask="!forint" maxLength="12" metaType="2"/>
+                        </Layout>
+                    </Layout>
+                </Layout>
+            </Layout>
+            <Layout label="14. Vagyon- és balesetbiztosítási szolgáltatás esetén az adóalap 2,5%-a" type="SUBTITLE" wId="FG6_ST4">
+                <Layout type="GROUP" wId="FG6_ST4_G1">
+                    <Layout type="INLINE" wId="FG6_ST4_G1_I1">
+                        <Layout fixGrid="false" grid="4" type="INLINE_GROUP" wId="FG6_ST4_G1_I1_IG1">
+                            <Field ariaText="14. Vagyon- és balesetbiztosítási szolgáltatás esetén az adóalap 2,5%-a" id="0B0001D0014BA" label="" mandatory="false" readonly="false" searcher="false" type="TEXT" vid="[01]B14" webLength="4" wId="FG6_ST4_G1_I1_IG1_F1" calculated="true" default="false" help="D_27298.html" irids="10" mask="!forint" maxLength="12" metaType="2"/>
+                        </Layout>
+                    </Layout>
+                </Layout>
+            </Layout>
+            <Layout label="15. Vagyon- és balesetbiztosítási szolgáltatás esetén az adóalap 5%-a" type="SUBTITLE" wId="FG6_ST5">
+                <Layout type="GROUP" wId="FG6_ST5_G1">
+                    <Layout type="INLINE" wId="FG6_ST5_G1_I1">
+                        <Layout fixGrid="false" grid="4" type="INLINE_GROUP" wId="FG6_ST5_G1_I1_IG1">
+                            <Field ariaText="15. Vagyon- és balesetbiztosítási szolgáltatás esetén az adóalap 5%-a" id="0B0001D0015BA" label="" mandatory="false" readonly="false" searcher="false" type="TEXT" vid="[01]B15" webLength="4" wId="FG6_ST5_G1_I1_IG1_F1" calculated="true" default="false" help="D_27313.html" irids="10" mask="!forint" maxLength="12" metaType="2"/>
+                        </Layout>
+                    </Layout>
+                </Layout>
+            </Layout>
+            <Layout label="16. Vagyon- és balesetbiztosítási szolgáltatás esetén az adóalap 10%-a" type="SUBTITLE" wId="FG6_ST6">
+                <Layout type="GROUP" wId="FG6_ST6_G1">
+                    <Layout type="INLINE" wId="FG6_ST6_G1_I1">
+                        <Layout fixGrid="false" grid="4" type="INLINE_GROUP" wId="FG6_ST6_G1_I1_IG1">
+                            <Field ariaText="16. Vagyon- és balesetbiztosítási szolgáltatás esetén az adóalap 10%-a" id="0B0001D0016BA" label="" mandatory="false" readonly="false" searcher="false" type="TEXT" vid="[01]B16" webLength="4" wId="FG6_ST6_G1_I1_IG1_F1" calculated="true" default="false" help="D_27314.html" irids="10" mask="!forint" maxLength="12" metaType="2"/>
+                        </Layout>
+                    </Layout>
+                </Layout>
+            </Layout>
+            <Layout label="17. Kötelező gépjármű-felelősségbiztosítási szolgáltatás esetén  az adóalap 23 %-a, de a biztosító kockázatviselésével érintett időtartam naptári napjaira legfeljebb 83 forint / gépjármű" type="SUBTITLE" wId="FG6_ST7">
+                <Layout type="GROUP" wId="FG6_ST7_G1">
+                    <Layout type="INLINE" wId="FG6_ST7_G1_I1">
+                        <Layout fixGrid="false" grid="4" type="INLINE_GROUP" wId="FG6_ST7_G1_I1_IG1">
+                            <Field ariaText="17. Kötelező gépjármű-felelősségbiztosítási szolgáltatás esetén  az adóalap 23 %-a, de a biztosító kockázatviselésével érintett időtartam naptári napjaira legfeljebb 83 forint / gépjármű" id="0B0001D0017BA" label="" mandatory="false" readonly="false" searcher="false" type="TEXT" vid="[01]B17" webLength="4" wId="FG6_ST7_G1_I1_IG1_F1" calculated="false" default="false" help="D_41294.html" irids="10" mask="!forint" maxLength="12" metaType="2"/>
+                        </Layout>
+                    </Layout>
+                </Layout>
+            </Layout>
+            <Layout label="18. Adó összesen ezer forintra kerekítve" type="SUBTITLE" wId="FG6_ST8">
+                <Layout type="GROUP" wId="FG6_ST8_G1">
+                    <Layout type="INLINE" wId="FG6_ST8_G1_I1">
+                        <Layout fixGrid="false" grid="4" type="INLINE_GROUP" wId="FG6_ST8_G1_I1_IG1">
+                            <Field ariaText="18. Adó összesen ezer forintra kerekítve" id="0B0001D0018BA" label="" mandatory="false" readonly="false" searcher="false" type="TEXT" vid="[01]B18" webLength="4" wId="FG6_ST8_G1_I1_IG1_F1" calculated="true" default="false" help="D_135.html" irids="10" mask="!ezer" maxLength="13" metaType="2"/>
+                        </Layout>
+                    </Layout>
+                </Layout>
+            </Layout>
+        </FieldGroup>
+        <FieldGroup defaultGroup="false" index="6" maxCount="0" toggleSwitch="false" type="SIMPLE" webHelp="G_120053.html" fgroupType="NORMAL" id="120053" name="A biztosítási pótadóelőleg alapja" wId="FG7">
+            <Fid>0C0001C0001BA</Fid>
+            <Fid>0C0001C0002BA</Fid>
+            <Layout label="1. A Biztosítási adóról szóló 2012. évi CII. törvény szerinti biztosítási szolgáltatás (casco, vagyon- és balesetbiztosítás, kötelező gépjármű-felelősségbiztosítás szolgáltatás)  nyújtásából származó biztosítási díj összege" type="SUBTITLE" wId="FG7_ST1">
+                <Layout grid="4" longLabel="false" type="VERTICAL" wId="FG7_ST1_V1">
+                    <Field ariaText="1. A Biztosítási adóról szóló 2012. évi CII. törvény szerinti biztosítási szolgáltatás (casco, vagyon- és balesetbiztosítás, kötelező gépjármű-felelősségbiztosítás szolgáltatás)  nyújtásából származó biztosítási díj összege" id="0C0001C0001BA" label="" mandatory="false" readonly="false" searcher="false" type="TEXT" vid="[03]B1" webLength="4" wId="FG7_ST1_V1_F1" calculated="false" default="false" help="D_41315.html" irids="10" mask="!forint" maxLength="12" metaType="2"/>
+                </Layout>
+            </Layout>
+            <Layout label="2. A 2014. évi LXXXVIII. törvény 2. melléklete szerinti biztosítási ágazatokba tartozó biztosítási szolgáltatás nyújtásából származó, Biztosítási adóról szóló 2012. évi CII. törvény szerinti biztosítási díj összege" type="SUBTITLE" wId="FG7_ST2">
+                <Layout grid="4" longLabel="false" type="VERTICAL" wId="FG7_ST2_V1">
+                    <Field ariaText="2. A 2014. évi LXXXVIII. törvény 2. melléklete szerinti biztosítási ágazatokba tartozó biztosítási szolgáltatás nyújtásából származó, Biztosítási adóról szóló 2012. évi CII. törvény szerinti biztosítási díj összege" id="0C0001C0002BA" label="" mandatory="false" readonly="false" searcher="false" type="TEXT" vid="[03]B2" webLength="4" wId="FG7_ST2_V1_F1" calculated="false" default="false" help="D_41316.html" irids="10" mask="!forint" maxLength="12" metaType="2"/>
+                </Layout>
+            </Layout>
+        </FieldGroup>
+        <FieldGroup defaultGroup="false" index="7" maxCount="0" toggleSwitch="false" type="SIMPLE" webHelp="G_120056.html" fgroupType="NORMAL" id="120056" name="Az adóév tizenkettedik hónap 10. napjáig az adóév első tizenegy hónapjára vonatkozó Bizta tv. 4. § (2) bekezdés szerinti adóalap alapulvételével számított pótadóelőleg" wId="FG8">
+            <Fid>0C0001D0003BA</Fid>
+            <Fid>0C0001D0004BA</Fid>
+            <Fid>0C0001D0005BA</Fid>
+            <Fid>0C0001D0006BA</Fid>
+            <Fid>0C0001D0007BA</Fid>
+            <Fid>0C0001D0008BA</Fid>
+            <Fid>0C0001D0009BA</Fid>
+            <Fid>0C0001D0010BA</Fid>
+            <Layout label="3. A Biztosítási adóról szóló 2012. évi CII. törvény szerinti biztosítási szolgáltatás nyújtásából származó biztosítási díj összegének 48 milliárd forintot meg nem haladó része után 3 százalék" type="SUBTITLE" wId="FG8_ST1">
+                <Layout grid="4" longLabel="false" type="VERTICAL" wId="FG8_ST1_V1">
+                    <Field ariaText="3. A Biztosítási adóról szóló 2012. évi CII. törvény szerinti biztosítási szolgáltatás nyújtásából származó biztosítási díj összegének 48 milliárd forintot meg nem haladó része után 3 százalék" id="0C0001D0003BA" label="" mandatory="false" readonly="false" searcher="false" type="TEXT" vid="[03]B3" webLength="4" wId="FG8_ST1_V1_F1" calculated="true" default="false" help="D_41319.html" irids="10" mask="!forint" maxLength="12" metaType="2"/>
+                </Layout>
+            </Layout>
+            <Layout label="4. A Biztosítási adóról szóló 2012. évi CII. törvény szerinti biztosítási szolgáltatás nyújtásából származó biztosítási díj összegének 48 milliárd forintot meghaladó része után 14 százalék" type="SUBTITLE" wId="FG8_ST2">
+                <Layout grid="4" longLabel="false" type="VERTICAL" wId="FG8_ST2_V1">
+                    <Field ariaText="4. A Biztosítási adóról szóló 2012. évi CII. törvény szerinti biztosítási szolgáltatás nyújtásából származó biztosítási díj összegének 48 milliárd forintot meghaladó része után 14 százalék" id="0C0001D0004BA" label="" mandatory="false" readonly="false" searcher="false" type="TEXT" vid="[03]B4" webLength="4" wId="FG8_ST2_V1_F1" calculated="true" default="false" help="D_41320.html" irids="10" mask="!forint" maxLength="12" metaType="2"/>
+                </Layout>
+            </Layout>
+            <Layout label="5. A 3. + 4. sorokban szereplő adatok együttes összege" type="SUBTITLE" wId="FG8_ST3">
+                <Layout grid="4" longLabel="false" type="VERTICAL" wId="FG8_ST3_V1">
+                    <Field ariaText="5. A 3. + 4. sorokban szereplő adatok együttes összege" id="0C0001D0005BA" label="" mandatory="false" readonly="false" searcher="false" type="TEXT" vid="[03]B5" webLength="4" wId="FG8_ST3_V1_F1" calculated="true" default="false" help="D_41323.html" irids="10" mask="!forint" maxLength="12" metaType="2"/>
+                </Layout>
+            </Layout>
+            <Layout label="6. A 2014. évi LXXXVIII. törvény 2. melléklete szerinti biztosítási ágazatokba tartozó biztosítási szolgáltatás nyújtásából származó, Biztosítási adóról szóló 2012. évi CII. törvény szerinti biztosítási díj összegének 48 milliárd forintot meg nem haladó része után 2 százalék" type="SUBTITLE" wId="FG8_ST4">
+                <Layout grid="4" longLabel="false" type="VERTICAL" wId="FG8_ST4_V1">
+                    <Field ariaText="6. A 2014. évi LXXXVIII. törvény 2. melléklete szerinti biztosítási ágazatokba tartozó biztosítási szolgáltatás nyújtásából származó, Biztosítási adóról szóló 2012. évi CII. törvény szerinti biztosítási díj összegének 48 milliárd forintot meg nem haladó része után 2 százalék" id="0C0001D0006BA" label="" mandatory="false" readonly="false" searcher="false" type="TEXT" vid="[03]B6" webLength="4" wId="FG8_ST4_V1_F1" calculated="true" default="false" help="D_41324.html" irids="10" mask="!forint" maxLength="12" metaType="2"/>
+                </Layout>
+            </Layout>
+            <Layout label="7. A 2014. évi LXXXVIII. törvény 2. melléklete szerinti biztosítási ágazatokba tartozó biztosítási szolgáltatás nyújtásából származó, Biztosítási adóról szóló 2012. évi CII. törvény szerinti biztosítási díj összegének 48 milliárd forintot meghaladó része után 6 százalék " type="SUBTITLE" wId="FG8_ST5">
+                <Layout grid="4" longLabel="false" type="VERTICAL" wId="FG8_ST5_V1">
+                    <Field ariaText="7. A 2014. évi LXXXVIII. törvény 2. melléklete szerinti biztosítási ágazatokba tartozó biztosítási szolgáltatás nyújtásából származó, Biztosítási adóról szóló 2012. évi CII. törvény szerinti biztosítási díj összegének 48 milliárd forintot meghaladó része után 6 százalék " id="0C0001D0007BA" label="" mandatory="false" readonly="false" searcher="false" type="TEXT" vid="[03]B7" webLength="4" wId="FG8_ST5_V1_F1" calculated="true" default="false" help="D_41325.html" irids="10" mask="!forint" maxLength="12" metaType="2"/>
+                </Layout>
+            </Layout>
+            <Layout label="8. A 6. + 7. sorokban szereplő adatok együttes összege" type="SUBTITLE" wId="FG8_ST6">
+                <Layout grid="4" longLabel="false" type="VERTICAL" wId="FG8_ST6_V1">
+                    <Field ariaText="8. A 6. + 7. sorokban szereplő adatok együttes összege" id="0C0001D0008BA" label="" mandatory="false" readonly="false" searcher="false" type="TEXT" vid="[03]B8" webLength="4" wId="FG8_ST6_V1_F1" calculated="true" default="false" help="D_41321.html" irids="10" mask="!forint" maxLength="13" metaType="2"/>
+                </Layout>
+            </Layout>
+            <Layout label="9. A biztosítási pótadó csökkentésének összege (2620-05 lap 4. sor)" type="SUBTITLE" wId="FG8_ST7">
+                <Layout grid="4" longLabel="false" type="VERTICAL" wId="FG8_ST7_V1">
+                    <Field ariaText="9. A biztosítási pótadó csökkentésének összege (2620-05 lap 4. sor)" id="0C0001D0009BA" label="" mandatory="false" readonly="false" searcher="false" type="TEXT" vid="[03]B9" webLength="4" wId="FG8_ST7_V1_F1" calculated="true" default="false" help="D_41329.html" irids="3" mask="!ezer" maxLength="13" metaType="2"/>
+                </Layout>
+            </Layout>
+            <Layout label="10. Fizetendő pótadóelőleg összege (a 5. és a 8. sorok együttes összege, csökkentve a 9. sor összegével ezer forintra kerekítve)                " type="SUBTITLE" wId="FG8_ST8">
+                <Layout grid="4" longLabel="false" type="VERTICAL" wId="FG8_ST8_V1">
+                    <Field ariaText="10. Fizetendő pótadóelőleg összege (a 5. és a 8. sorok együttes összege, csökkentve a 9. sor összegével ezer forintra kerekítve)                " id="0C0001D0010BA" label="" mandatory="false" readonly="false" searcher="false" type="TEXT" vid="[03]B10" webLength="4" wId="FG8_ST8_V1_F1" calculated="true" default="false" help="D_41373.html" irids="3" mask="!ezer" maxLength="13" metaType="2"/>
+                </Layout>
+            </Layout>
+        </FieldGroup>
+        <FieldGroup defaultGroup="false" index="8" maxCount="0" toggleSwitch="false" type="SIMPLE" webHelp="G_120058.html" fgroupType="NORMAL" id="120058" name="A biztosítási pótadó alapja" wId="FG9">
+            <Fid>0D0001C0001BA</Fid>
+            <Fid>0D0001C0002BA</Fid>
+            <Layout label="1. A Biztosítási adóról szóló 2012. évi CII. törvény szerinti biztosítási szolgáltatás (casco, vagyon- és balesetbiztosítás, kötelező gépjármű-felelősségbiztosítás szolgáltatás) nyújtásából származó biztosítási díj összege" type="SUBTITLE" wId="FG9_ST1">
+                <Layout grid="4" longLabel="false" type="VERTICAL" wId="FG9_ST1_V1">
+                    <Field ariaText="1. A Biztosítási adóról szóló 2012. évi CII. törvény szerinti biztosítási szolgáltatás (casco, vagyon- és balesetbiztosítás, kötelező gépjármű-felelősségbiztosítás szolgáltatás) nyújtásából származó biztosítási díj összege" id="0D0001C0001BA" label="" mandatory="false" readonly="false" searcher="false" type="TEXT" vid="[04]B1" webLength="4" wId="FG9_ST1_V1_F1" calculated="false" default="false" help="D_41346.html" irids="10" mask="!forint" maxLength="12" metaType="2"/>
+                </Layout>
+            </Layout>
+            <Layout label="2. A 2014. évi LXXXVIII. törvény 2. melléklete szerinti biztosítási ágazatokba tartozó biztosítási szolgáltatás nyújtásából származó, Biztosítási adóról szóló 2012. évi CII. törvény szerinti  biztosítási díj összege" type="SUBTITLE" wId="FG9_ST2">
+                <Layout grid="4" longLabel="false" type="VERTICAL" wId="FG9_ST2_V1">
+                    <Field ariaText="2. A 2014. évi LXXXVIII. törvény 2. melléklete szerinti biztosítási ágazatokba tartozó biztosítási szolgáltatás nyújtásából származó, Biztosítási adóról szóló 2012. évi CII. törvény szerinti  biztosítási díj összege" id="0D0001C0002BA" label="" mandatory="false" readonly="false" searcher="false" type="TEXT" vid="[04]B2" webLength="4" wId="FG9_ST2_V1_F1" calculated="false" default="false" help="D_41347.html" irids="10" mask="!forint" maxLength="12" metaType="2"/>
+                </Layout>
+            </Layout>
+        </FieldGroup>
+        <FieldGroup defaultGroup="false" index="9" maxCount="0" toggleSwitch="false" type="SIMPLE" webHelp="G_120059.html" fgroupType="NORMAL" id="120059" name="A biztosítási pótadó mértéke a 2026-ban kezdődő adóévben" wId="FG10">
+            <Fid>0D0001D0003BA</Fid>
+            <Fid>0D0001D0004BA</Fid>
+            <Fid>0D0001D0005BA</Fid>
+            <Fid>0D0001D0006BA</Fid>
+            <Fid>0D0001D0007BA</Fid>
+            <Fid>0D0001D0008BA</Fid>
+            <Fid>0D0001D0009BA</Fid>
+            <Fid>0D0001D50037A</Fid>
+            <Fid>0D0001D0010BA</Fid>
+            <Fid>0D0001D0011BA</Fid>
+            <Layout label="3. A Biztosítási adóról szóló 2012. évi CII. törvény szerinti biztosítási szolgáltatás nyújtásából származó biztosítási díj összegének 48 milliárd forintot meg nem haladó része után 3 százalék" type="SUBTITLE" wId="FG10_ST1">
+                <Layout grid="4" longLabel="false" type="VERTICAL" wId="FG10_ST1_V1">
+                    <Field ariaText="3. A Biztosítási adóról szóló 2012. évi CII. törvény szerinti biztosítási szolgáltatás nyújtásából származó biztosítási díj összegének 48 milliárd forintot meg nem haladó része után 3 százalék" id="0D0001D0003BA" label="" mandatory="false" readonly="false" searcher="false" type="TEXT" vid="[04]B3" webLength="4" wId="FG10_ST1_V1_F1" calculated="true" default="false" help="D_41348.html" irids="10" mask="!forint" maxLength="12" metaType="2"/>
+                </Layout>
+            </Layout>
+            <Layout label="4. A Biztosítási adóról szóló 2012. évi CII. törvény szerinti biztosítási szolgáltatás nyújtásából származó biztosítási díj összegének 48 milliárd forintot meghaladó része után 14 százalék" type="SUBTITLE" wId="FG10_ST2">
+                <Layout grid="4" longLabel="false" type="VERTICAL" wId="FG10_ST2_V1">
+                    <Field ariaText="4. A Biztosítási adóról szóló 2012. évi CII. törvény szerinti biztosítási szolgáltatás nyújtásából származó biztosítási díj összegének 48 milliárd forintot meghaladó része után 14 százalék" id="0D0001D0004BA" label="" mandatory="false" readonly="false" searcher="false" type="TEXT" vid="[04]B4" webLength="4" wId="FG10_ST2_V1_F1" calculated="true" default="false" help="D_41349.html" irids="10" mask="!forint" maxLength="12" metaType="2"/>
+                </Layout>
+            </Layout>
+            <Layout label="5. A 3. + 4. sorokban szereplő adatok együttes összege" type="SUBTITLE" wId="FG10_ST3">
+                <Layout grid="4" longLabel="false" type="VERTICAL" wId="FG10_ST3_V1">
+                    <Field ariaText="5. A 3. + 4. sorokban szereplő adatok együttes összege" id="0D0001D0005BA" label="" mandatory="false" readonly="false" searcher="false" type="TEXT" vid="[04]B5" webLength="4" wId="FG10_ST3_V1_F1" calculated="true" default="false" help="D_41352.html" irids="10" mask="!forint" maxLength="12" metaType="2"/>
+                </Layout>
+            </Layout>
+            <Layout label="6. A 2014. évi LXXXVIII. törvény 2. melléklete szerinti biztosítási ágazatokba tartozó biztosítás  szolgáltatás nyújtásából származó, Biztosítási adóról szóló 2012. évi CII. törvény szerinti biztosítási díj összegének 48 milliárd forintot meg nem haladó része után 2 százalék" type="SUBTITLE" wId="FG10_ST4">
+                <Layout grid="4" longLabel="false" type="VERTICAL" wId="FG10_ST4_V1">
+                    <Field ariaText="6. A 2014. évi LXXXVIII. törvény 2. melléklete szerinti biztosítási ágazatokba tartozó biztosítás  szolgáltatás nyújtásából származó, Biztosítási adóról szóló 2012. évi CII. törvény szerinti biztosítási díj összegének 48 milliárd forintot meg nem haladó része után 2 százalék" id="0D0001D0006BA" label="" mandatory="false" readonly="false" searcher="false" type="TEXT" vid="[04]B6" webLength="4" wId="FG10_ST4_V1_F1" calculated="true" default="false" help="D_41353.html" irids="10" mask="!forint" maxLength="12" metaType="2"/>
+                </Layout>
+            </Layout>
+            <Layout label="7. A 2014. évi LXXXVIII. törvény 2. melléklete szerinti biztosítási ágazatokba tartozó biztosítási szolgáltatás nyújtásából származó, Biztosítási adóról szóló 2012. évi CII. törvény szerinti biztosítási díj összegének 48 milliárd forintot meghaladó része után 6 százalék" type="SUBTITLE" wId="FG10_ST5">
+                <Layout grid="4" longLabel="false" type="VERTICAL" wId="FG10_ST5_V1">
+                    <Field ariaText="7. A 2014. évi LXXXVIII. törvény 2. melléklete szerinti biztosítási ágazatokba tartozó biztosítási szolgáltatás nyújtásából származó, Biztosítási adóról szóló 2012. évi CII. törvény szerinti biztosítási díj összegének 48 milliárd forintot meghaladó része után 6 százalék" id="0D0001D0007BA" label="" mandatory="false" readonly="false" searcher="false" type="TEXT" vid="[04]B7" webLength="4" wId="FG10_ST5_V1_F1" calculated="true" default="false" help="D_41354.html" irids="10" mask="!forint" maxLength="12" metaType="2"/>
+                </Layout>
+            </Layout>
+            <Layout label="8. A 6. + 7. sorokban szereplő adatok együttes összege" type="SUBTITLE" wId="FG10_ST6">
+                <Layout grid="4" longLabel="false" type="VERTICAL" wId="FG10_ST6_V1">
+                    <Field ariaText="8. A 6. + 7. sorokban szereplő adatok együttes összege" id="0D0001D0008BA" label="" mandatory="false" readonly="false" searcher="false" type="TEXT" vid="[04]B8" webLength="4" wId="FG10_ST6_V1_F1" calculated="true" default="false" help="D_41350.html" irids="10" mask="!forint" maxLength="13" metaType="2"/>
+                </Layout>
+            </Layout>
+            <Layout label="9. Az adóév tizenkettedik hónap 10. napjáig bevallott kedvezmény nélkül számított pótadóelőleg összege" type="SUBTITLE" wId="FG10_ST7">
+                <Layout grid="4" longLabel="false" type="VERTICAL" wId="FG10_ST7_V1">
+                    <Field ariaText="9. Az adóév tizenkettedik hónap 10. napjáig bevallott kedvezmény nélkül számított pótadóelőleg összege" id="0D0001D0009BA" label="" mandatory="false" readonly="false" searcher="false" type="TEXT" vid="[04]B9" webLength="4" wId="FG10_ST7_V1_F1" calculated="false" default="false" help="D_41376.html" irids="10" mask="!ezer" maxLength="13" metaType="2"/>
+                </Layout>
+            </Layout>
+            <Layout label="12. Az adóév tizenkettedik hónapjára eső kedvezmény összege" type="SUBTITLE" wId="FG10_ST8">
+                <Layout grid="4" longLabel="false" type="VERTICAL" wId="FG10_ST8_V1">
+                    <Field ariaText="12. Az adóév tizenkettedik hónapjára eső kedvezmény összege" id="0D0001D50037A" label="" mandatory="false" readonly="false" searcher="false" type="TEXT" vid="[04]B12" webLength="4" wId="FG10_ST8_V1_F1" calculated="true" default="false" help="D_41421.html" irids="3" mask="!ezer" maxLength="13" metaType="2"/>
+                </Layout>
+            </Layout>
+            <Layout label="10. Az 5. + 8. - 9. - 12. sorok együttes összege" type="SUBTITLE" wId="FG10_ST9">
+                <Layout grid="4" longLabel="false" type="VERTICAL" wId="FG10_ST9_V1">
+                    <Field ariaText="10. Az 5. + 8. - 9. - 12. sorok együttes összege" id="0D0001D0010BA" label="" mandatory="false" readonly="false" searcher="false" type="TEXT" vid="[04]B10" webLength="4" wId="FG10_ST9_V1_F1" calculated="true" default="false" help="D_41356.html" irids="10" mask="!ezer" maxLength="13" metaType="2"/>
+                </Layout>
+            </Layout>
+            <Layout label="11. Fizetendő pótadó összege (A 10. sor b) oszlopa alapján  kiszámított összeg 50 %-a)                " type="SUBTITLE" wId="FG10_ST10">
+                <Layout grid="4" longLabel="false" type="VERTICAL" wId="FG10_ST10_V1">
+                    <Field ariaText="11. Fizetendő pótadó összege (A 10. sor b) oszlopa alapján  kiszámított összeg 50 %-a)                " id="0D0001D0011BA" label="" mandatory="false" readonly="false" searcher="false" type="TEXT" vid="[04]B11" webLength="4" wId="FG10_ST10_V1_F1" calculated="true" default="false" help="D_41377.html" irids="10" mask="!ezer" maxLength="13" metaType="2"/>
+                </Layout>
+            </Layout>
+        </FieldGroup>
+        <FieldGroup defaultGroup="false" index="10" maxCount="0" toggleSwitch="false" type="SIMPLE" webHelp="G_120063.html" fgroupType="NORMAL" id="120063" name="A biztosítási pótadó csökkentő tételeinek levezetése" wId="FG11">
+            <Fid>0E0001C0001BA</Fid>
+            <Fid>0E0001C0002BA</Fid>
+            <Fid>0E0001C0003BA</Fid>
+            <Fid>0E0001C0004BA</Fid>
+            <Fid>0E0001C50038A</Fid>
+            <Fid>0E0001C50039A</Fid>
+            <Fid>0E0001C50040A</Fid>
+            <Fid>0E0001C50041A</Fid>
+            <Layout label="1. A biztosító tulajdonában lévő állampapírok 2026. január 1-je és 2026. november  30-a közötti időszakra vonatkozó napi átlagos állománya névértéken" type="SUBTITLE" wId="FG11_ST1">
+                <Layout grid="4" longLabel="false" type="VERTICAL" wId="FG11_ST1_V1">
+                    <Field ariaText="1. A biztosító tulajdonában lévő állampapírok 2026. január 1-je és 2026. november  30-a közötti időszakra vonatkozó napi átlagos állománya névértéken" id="0E0001C0001BA" label="" mandatory="false" readonly="false" searcher="false" type="TEXT" vid="[05]B1" webLength="4" wId="FG11_ST1_V1_F1" calculated="false" default="false" help="D_41404.html" irids="3" mask="!ezer" maxLength="12" metaType="2"/>
+                </Layout>
+            </Layout>
+            <Layout label="2. A biztosító tulajdonában lévő állampapírok 2025. szeptember 1-je és 2025. november 30-a  közötti időszakra vonatkozó napi átlagos állománya névértéken" type="SUBTITLE" wId="FG11_ST2">
+                <Layout grid="4" longLabel="false" type="VERTICAL" wId="FG11_ST2_V1">
+                    <Field ariaText="2. A biztosító tulajdonában lévő állampapírok 2025. szeptember 1-je és 2025. november 30-a  közötti időszakra vonatkozó napi átlagos állománya névértéken" id="0E0001C0002BA" label="" mandatory="false" readonly="false" searcher="false" type="TEXT" vid="[05]B2" webLength="4" wId="FG11_ST2_V1_F1" calculated="false" default="false" help="D_41405.html" irids="3" mask="!ezer" maxLength="12" metaType="2"/>
+                </Layout>
+            </Layout>
+            <Layout label="3. A biztosító állampapír állományának változása" type="SUBTITLE" wId="FG11_ST3">
+                <Layout grid="4" longLabel="false" type="VERTICAL" wId="FG11_ST3_V1">
+                    <Field ariaText="3. A biztosító állampapír állományának változása" id="0E0001C0003BA" label="" mandatory="false" readonly="false" searcher="false" type="TEXT" vid="[05]B3" webLength="4" wId="FG11_ST3_V1_F1" calculated="true" default="false" help="D_41418.html" irids="10" mask="!ezer" maxLength="12" metaType="2"/>
+                </Layout>
+            </Layout>
+            <Layout label="4. A biztosítási pótadó csökkentésének összege (az állampapír állomány névérték-növekményének  60 százaléka, de legfeljebb a Biztosítási adóról szóló 2012. évi CII. törvény 5. § (13) bekezdésében meghatározott összeg)" type="SUBTITLE" wId="FG11_ST4">
+                <Layout grid="4" longLabel="false" type="VERTICAL" wId="FG11_ST4_V1">
+                    <Field ariaText="4. A biztosítási pótadó csökkentésének összege (az állampapír állomány névérték-növekményének  60 százaléka, de legfeljebb a Biztosítási adóról szóló 2012. évi CII. törvény 5. § (13) bekezdésében meghatározott összeg)" id="0E0001C0004BA" label="" mandatory="false" readonly="false" searcher="false" type="TEXT" vid="[05]B4" webLength="4" wId="FG11_ST4_V1_F1" calculated="true" default="false" help="D_41419.html" irids="3" mask="!ezer" maxLength="12" metaType="2"/>
+                </Layout>
+            </Layout>
+            <Layout label="5. Az állampapír állomány névérték-növekményének 60 százaléka" type="SUBTITLE" wId="FG11_ST5">
+                <Layout grid="4" longLabel="false" type="VERTICAL" wId="FG11_ST5_V1">
+                    <Field ariaText="5. Az állampapír állomány névérték-növekményének 60 százaléka" id="0E0001C50038A" label="" mandatory="false" readonly="false" searcher="false" type="TEXT" vid="[05]B5" webLength="4" wId="FG11_ST5_V1_F1" calculated="true" default="false" help="D_41422.html" irids="3" mask="!ezer" maxLength="12" metaType="2"/>
+                </Layout>
+            </Layout>
+            <Layout label="6. Az adóévre vonatkozóan a Biztosítási adóról szóló 2012. évi CII. törvény 5. § (3) bekezdés a) pontja szerinti adómértékkel számított fizetendő adó 40 százaléka és a (3) bekezdés b) pontja szerinti  adómértékkel fizetendő adó összege" type="SUBTITLE" wId="FG11_ST6">
+                <Layout grid="4" longLabel="false" type="VERTICAL" wId="FG11_ST6_V1">
+                    <Field ariaText="6. Az adóévre vonatkozóan a Biztosítási adóról szóló 2012. évi CII. törvény 5. § (3) bekezdés a) pontja szerinti adómértékkel számított fizetendő adó 40 százaléka és a (3) bekezdés b) pontja szerinti  adómértékkel fizetendő adó összege" id="0E0001C50039A" label="" mandatory="false" readonly="false" searcher="false" type="TEXT" vid="[05]B6" webLength="4" wId="FG11_ST6_V1_F1" calculated="true" default="false" help="D_41423.html" irids="3" mask="!ezer" maxLength="12" metaType="2"/>
+                </Layout>
+            </Layout>
+            <Layout label="7. Az adóév tizenkettedik hónap 10. napjáig bevallott biztosítási pótadó csökkentésének összege" type="SUBTITLE" wId="FG11_ST7">
+                <Layout grid="4" longLabel="false" type="VERTICAL" wId="FG11_ST7_V1">
+                    <Field ariaText="7. Az adóév tizenkettedik hónap 10. napjáig bevallott biztosítási pótadó csökkentésének összege" id="0E0001C50040A" label="" mandatory="false" readonly="false" searcher="false" type="TEXT" vid="[05]B7" webLength="4" wId="FG11_ST7_V1_F1" calculated="false" default="false" help="D_41424.html" irids="3" mask="!ezer" maxLength="12" metaType="2"/>
+                </Layout>
+            </Layout>
+            <Layout label="8. Az adóév tizenkettedik hónapjára eső kedvezmény összege (4. - 7. sor)" type="SUBTITLE" wId="FG11_ST8">
+                <Layout grid="4" longLabel="false" type="VERTICAL" wId="FG11_ST8_V1">
+                    <Field ariaText="8. Az adóév tizenkettedik hónapjára eső kedvezmény összege (4. - 7. sor)" id="0E0001C50041A" label="" mandatory="false" readonly="false" searcher="false" type="TEXT" vid="[05]B8" webLength="4" wId="FG11_ST8_V1_F1" calculated="true" default="false" help="D_41425.html" irids="3" mask="!ezer" maxLength="12" metaType="2"/>
+                </Layout>
+            </Layout>
+        </FieldGroup>
+        <FieldGroup defaultGroup="false" index="11" maxCount="0" toggleSwitch="false" type="SIMPLE" webHelp="G_120018.html" fgroupType="NORMAL" id="120018" name="Ismételt önellenőrzés" wId="FG12">
+            <Fid>0F0001C001A</Fid>
+            <Layout type="HORIZONTAL" wId="FG12_H1">
+                <Field id="0F0001C001A" label="Ismételt önellenőrzés jelölése" labelPosition="RIGHT" mandatory="false" readonly="false" searcher="false" type="CHECKBOX" vid="ismetelt_onellenorzes" webLength="4" wId="FG12_H1_F1" calculated="false" default="false" help="D_20706.html" irids="9" metaType="4"/>
+            </Layout>
+        </FieldGroup>
+        <FieldGroup defaultGroup="false" index="12" maxCount="0" toggleSwitch="false" type="SIMPLE" webHelp="G_120019.html" fgroupType="NORMAL" id="120019" name="Önellenőrzés eredményeként kimutatott adó összegének változása" wId="FG13">
+            <Fid>0F0001D0001CA</Fid>
+            <Fid>0F0001D0001DA</Fid>
+            <Fid>0F0001D0001EA</Fid>
+            <Fid>0F0001D0002CA</Fid>
+            <Fid>0F0001D0002DA</Fid>
+            <Fid>0F0001D0002EA</Fid>
+            <Fid>0F0001D0003CA</Fid>
+            <Fid>0F0001D0003DA</Fid>
+            <Fid>0F0001D0003EA</Fid>
+            <Fid>0F0001D0004EA</Fid>
+            <Fid>0F0001D0005FA</Fid>
+            <Layout label="1. Casco biztosítási szolgáltatás esetén " type="SUBTITLE" wId="FG13_ST1">
+                <Layout type="GROUP" wId="FG13_ST1_G1">
+                    <Layout type="INLINE" wId="FG13_ST1_G1_I1">
+                        <Layout fixGrid="false" grid="4" type="INLINE_GROUP" wId="FG13_ST1_G1_I1_IG1">
+                            <Field id="0F0001D0001CA" label="Eredeti adókötelezettség összege" labelPosition="TOP" mandatory="false" readonly="false" searcher="false" type="TEXT" vid="[02]C1" webLength="4" wId="FG13_ST1_G1_I1_IG1_F1" calculated="false" default="false" help="D_41282.html" irids="10" mask="!forint" maxLength="12" metaType="2"/>
+                        </Layout>
+                        <Layout fixGrid="false" grid="4" type="INLINE_GROUP" wId="FG13_ST1_G1_I1_IG2">
+                            <Field id="0F0001D0001DA" label="Módosított adókötelezettség összege" labelPosition="TOP" mandatory="false" readonly="false" searcher="false" type="TEXT" vid="[02]D1" webLength="4" wId="FG13_ST1_G1_I1_IG2_F1" calculated="true" default="false" help="D_41283.html" irids="10" mask="!forint" maxLength="13" metaType="2"/>
+                        </Layout>
+                        <Layout fixGrid="false" grid="4" type="INLINE_GROUP" wId="FG13_ST1_G1_I1_IG3">
+                            <Field id="0F0001D0001EA" label="Adókötelezettség változása" labelPosition="TOP" mandatory="false" readonly="false" searcher="false" type="TEXT" vid="[02]E1" webLength="4" wId="FG13_ST1_G1_I1_IG3_F1" calculated="true" default="false" help="D_41284.html" irids="10" mask="!forint" maxLength="13" metaType="2"/>
+                        </Layout>
+                    </Layout>
+                </Layout>
+            </Layout>
+            <Layout label="2. Vagyon- és balesetbiztosítási szolgáltatás esetén" type="SUBTITLE" wId="FG13_ST2">
+                <Layout type="GROUP" wId="FG13_ST2_G1">
+                    <Layout type="INLINE" wId="FG13_ST2_G1_I1">
+                        <Layout fixGrid="false" grid="4" type="INLINE_GROUP" wId="FG13_ST2_G1_I1_IG1">
+                            <Field id="0F0001D0002CA" label="Eredeti adókötelezettség összege" labelPosition="TOP" mandatory="false" readonly="false" searcher="false" type="TEXT" vid="[02]C2" webLength="4" wId="FG13_ST2_G1_I1_IG1_F1" calculated="false" default="false" help="D_41285.html" irids="10" mask="!forint" maxLength="12" metaType="2"/>
+                        </Layout>
+                        <Layout fixGrid="false" grid="4" type="INLINE_GROUP" wId="FG13_ST2_G1_I1_IG2">
+                            <Field id="0F0001D0002DA" label="Módosított adókötelezettség összege" labelPosition="TOP" mandatory="false" readonly="false" searcher="false" type="TEXT" vid="[02]D2" webLength="4" wId="FG13_ST2_G1_I1_IG2_F1" calculated="true" default="false" help="D_41286.html" irids="10" mask="!forint" maxLength="13" metaType="2"/>
+                        </Layout>
+                        <Layout fixGrid="false" grid="4" type="INLINE_GROUP" wId="FG13_ST2_G1_I1_IG3">
+                            <Field id="0F0001D0002EA" label="Adókötelezettség változása" labelPosition="TOP" mandatory="false" readonly="false" searcher="false" type="TEXT" vid="[02]E2" webLength="4" wId="FG13_ST2_G1_I1_IG3_F1" calculated="true" default="false" help="D_41287.html" irids="10" mask="!forint" maxLength="13" metaType="2"/>
+                        </Layout>
+                    </Layout>
+                </Layout>
+            </Layout>
+            <Layout label="3. Kötelező gépjármű-felelősségbiztosítási szolgáltatás esetén" type="SUBTITLE" wId="FG13_ST3">
+                <Layout type="GROUP" wId="FG13_ST3_G1">
+                    <Layout type="INLINE" wId="FG13_ST3_G1_I1">
+                        <Layout fixGrid="false" grid="4" type="INLINE_GROUP" wId="FG13_ST3_G1_I1_IG1">
+                            <Field id="0F0001D0003CA" label="Eredeti adókötelezettség összege" labelPosition="TOP" mandatory="false" readonly="false" searcher="false" type="TEXT" vid="[02]C3" webLength="4" wId="FG13_ST3_G1_I1_IG1_F1" calculated="false" default="false" help="D_41296.html" irids="10" mask="!forint" maxLength="12" metaType="2"/>
+                        </Layout>
+                        <Layout fixGrid="false" grid="4" type="INLINE_GROUP" wId="FG13_ST3_G1_I1_IG2">
+                            <Field id="0F0001D0003DA" label="Módosított adókötelezettség összege" labelPosition="TOP" mandatory="false" readonly="false" searcher="false" type="TEXT" vid="[02]D3" webLength="4" wId="FG13_ST3_G1_I1_IG2_F1" calculated="true" default="false" help="D_41297.html" irids="10" mask="!forint" maxLength="13" metaType="2"/>
+                        </Layout>
+                        <Layout fixGrid="false" grid="4" type="INLINE_GROUP" wId="FG13_ST3_G1_I1_IG3">
+                            <Field id="0F0001D0003EA" label="Adókötelezettség változása" labelPosition="TOP" mandatory="false" readonly="false" searcher="false" type="TEXT" vid="[02]E3" webLength="4" wId="FG13_ST3_G1_I1_IG3_F1" calculated="true" default="false" help="D_41298.html" irids="10" mask="!forint" maxLength="13" metaType="2"/>
+                        </Layout>
+                    </Layout>
+                </Layout>
+            </Layout>
+            <Layout label="4. Önellenőrzés esetén az adókötelezettség változása összesen, ezer forintra kerekítve" type="SUBTITLE" wId="FG13_ST4">
+                <Layout type="GROUP" wId="FG13_ST4_G1">
+                    <Layout type="INLINE" wId="FG13_ST4_G1_I1">
+                        <Layout fixGrid="false" grid="4" type="INLINE_GROUP" wId="FG13_ST4_G1_I1_IG1">
+                            <Field id="0F0001D0004EA" label="Adókötelezettség változása" labelPosition="TOP" mandatory="false" readonly="false" searcher="false" type="TEXT" vid="[02]E4" webLength="4" wId="FG13_ST4_G1_I1_IG1_F1" calculated="true" default="false" help="D_41288.html" irids="10" mask="!ezer" maxLength="14" metaType="2"/>
+                        </Layout>
+                    </Layout>
+                </Layout>
+            </Layout>
+            <Layout label="5. Önellenőrzési pótlék összege ezer forintban" type="SUBTITLE" wId="FG13_ST5">
+                <Layout type="GROUP" wId="FG13_ST5_G1">
+                    <Layout type="INLINE" wId="FG13_ST5_G1_I1">
+                        <Layout fixGrid="false" grid="4" type="INLINE_GROUP" wId="FG13_ST5_G1_I1_IG1">
+                            <Field id="0F0001D0005FA" label="Kötelezettség összege" labelPosition="TOP" mandatory="false" readonly="false" searcher="false" type="TEXT" vid="[02]F5" webLength="4" wId="FG13_ST5_G1_I1_IG1_F1" calculated="false" default="false" help="D_41289.html" irids="10" mask="!ezer" maxLength="12" metaType="2"/>
+                        </Layout>
+                    </Layout>
+                </Layout>
+            </Layout>
+        </FieldGroup>
+        <FieldGroup defaultGroup="false" index="13" maxCount="0" toggleSwitch="false" type="SIMPLE" webHelp="G_120064.html" fgroupType="NORMAL" id="120064" name="Önellenőrzés eredményeként kimutatott biztosítási pótadóelőleg összegének változása" wId="FG14">
+            <Fid>0F0001E0006CA</Fid>
+            <Fid>0F0001E0006DA</Fid>
+            <Fid>0F0001E0006EA</Fid>
+            <Fid>0F0001E0007FA</Fid>
+            <Layout label="6. Önellenőrzés esetén az adókötelezettség változása ezer forintra kerekítve" type="SUBTITLE" wId="FG14_ST1">
+                <Layout type="GROUP" wId="FG14_ST1_G1">
+                    <Layout type="INLINE" wId="FG14_ST1_G1_I1">
+                        <Layout fixGrid="false" grid="4" type="INLINE_GROUP" wId="FG14_ST1_G1_I1_IG1">
+                            <Field id="0F0001E0006CA" label="Eredeti adókötelezettség összege" labelPosition="TOP" mandatory="false" readonly="false" searcher="false" type="TEXT" vid="[02]C6" webLength="4" wId="FG14_ST1_G1_I1_IG1_F1" calculated="false" default="false" help="D_41363.html" irids="10" mask="!ezer" maxLength="12" metaType="2"/>
+                        </Layout>
+                        <Layout fixGrid="false" grid="4" type="INLINE_GROUP" wId="FG14_ST1_G1_I1_IG2">
+                            <Field id="0F0001E0006DA" label="Módosított adókötelezettség összege" labelPosition="TOP" mandatory="false" readonly="false" searcher="false" type="TEXT" vid="[02]D6" webLength="4" wId="FG14_ST1_G1_I1_IG2_F1" calculated="true" default="false" help="D_41364.html" irids="10" mask="!ezer" maxLength="13" metaType="2"/>
+                        </Layout>
+                        <Layout fixGrid="false" grid="4" type="INLINE_GROUP" wId="FG14_ST1_G1_I1_IG3">
+                            <Field id="0F0001E0006EA" label="Adókötelezettség változása" labelPosition="TOP" mandatory="false" readonly="false" searcher="false" type="TEXT" vid="[02]E6" webLength="4" wId="FG14_ST1_G1_I1_IG3_F1" calculated="true" default="false" help="D_41365.html" irids="10" mask="!ezer" maxLength="13" metaType="2"/>
+                        </Layout>
+                    </Layout>
+                </Layout>
+            </Layout>
+            <Layout label="7. Önellenőrzési pótlék összege ezer forintban" type="SUBTITLE" wId="FG14_ST2">
+                <Layout type="GROUP" wId="FG14_ST2_G1">
+                    <Layout type="INLINE" wId="FG14_ST2_G1_I1">
+                        <Layout fixGrid="false" grid="4" type="INLINE_GROUP" wId="FG14_ST2_G1_I1_IG1">
+                            <Field id="0F0001E0007FA" label="Kötelezettség összege" labelPosition="TOP" mandatory="false" readonly="false" searcher="false" type="TEXT" vid="[02]F7" webLength="4" wId="FG14_ST2_G1_I1_IG1_F1" calculated="false" default="false" help="D_41366.html" irids="10" mask="!ezer" maxLength="12" metaType="2"/>
+                        </Layout>
+                    </Layout>
+                </Layout>
+            </Layout>
+        </FieldGroup>
+        <FieldGroup defaultGroup="false" index="14" maxCount="0" toggleSwitch="false" type="SIMPLE" webHelp="G_120065.html" fgroupType="NORMAL" id="120065" name="Önellenőrzés eredményeként kimutatott biztosítási pótadó-elszámolás összegének változása" wId="FG15">
+            <Fid>0F0001F0008CA</Fid>
+            <Fid>0F0001F0008DA</Fid>
+            <Fid>0F0001F0008EA</Fid>
+            <Fid>0F0001F0009FA</Fid>
+            <Layout label="8. Önellenőrzés esetén az adókötelezettség változása ezer forintra kerekítve" type="SUBTITLE" wId="FG15_ST1">
+                <Layout type="GROUP" wId="FG15_ST1_G1">
+                    <Layout type="INLINE" wId="FG15_ST1_G1_I1">
+                        <Layout fixGrid="false" grid="4" type="INLINE_GROUP" wId="FG15_ST1_G1_I1_IG1">
+                            <Field id="0F0001F0008CA" label="Eredeti adókötelezettség összege (c)" labelPosition="TOP" mandatory="false" readonly="false" searcher="false" type="TEXT" vid="[02]C8" webLength="4" wId="FG15_ST1_G1_I1_IG1_F1" calculated="false" default="false" help="D_41358.html" irids="10" mask="!ezer" maxLength="12" metaType="2"/>
+                        </Layout>
+                        <Layout fixGrid="false" grid="4" type="INLINE_GROUP" wId="FG15_ST1_G1_I1_IG2">
+                            <Field id="0F0001F0008DA" label="Módosított adókötelezettség összege (d)" labelPosition="TOP" mandatory="false" readonly="false" searcher="false" type="TEXT" vid="[02]D8" webLength="4" wId="FG15_ST1_G1_I1_IG2_F1" calculated="true" default="false" help="D_41359.html" irids="10" mask="!ezer" maxLength="13" metaType="2"/>
+                        </Layout>
+                        <Layout fixGrid="false" grid="4" type="INLINE_GROUP" wId="FG15_ST1_G1_I1_IG3">
+                            <Field id="0F0001F0008EA" label="Adókötelezettség változása (e)" labelPosition="TOP" mandatory="false" readonly="false" searcher="false" type="TEXT" vid="[02]E8" webLength="4" wId="FG15_ST1_G1_I1_IG3_F1" calculated="true" default="false" help="D_41360.html" irids="10" mask="!ezer" maxLength="13" metaType="2"/>
+                        </Layout>
+                    </Layout>
+                </Layout>
+            </Layout>
+            <Layout label="9. Önellenőrzési pótlék összege ezer forintban" type="SUBTITLE" wId="FG15_ST2">
+                <Layout type="GROUP" wId="FG15_ST2_G1">
+                    <Layout type="INLINE" wId="FG15_ST2_G1_I1">
+                        <Layout fixGrid="false" grid="4" type="INLINE_GROUP" wId="FG15_ST2_G1_I1_IG1">
+                            <Field id="0F0001F0009FA" label="Kötelezettség összege (f)" labelPosition="TOP" mandatory="false" readonly="false" searcher="false" type="TEXT" vid="[02]F9" webLength="4" wId="FG15_ST2_G1_I1_IG1_F1" calculated="false" default="false" help="D_41361.html" irids="10" mask="!ezer" maxLength="12" metaType="2"/>
+                        </Layout>
+                    </Layout>
+                </Layout>
+            </Layout>
+        </FieldGroup>
+        <FieldGroup defaultGroup="false" index="-1" maxCount="0" toggleSwitch="false" type="SIMPLE" fgroupType="WEBHEADER" id="120042" name="Fejléc" wId="FG16">
+            <Fid>0A0001C001A</Fid>
+            <Fid>0A0001C003A</Fid>
+            <Fid>0A0001C004A</Fid>
+            <Layout type="GROUP" wId="FG16_G1">
+                <Layout type="INLINE" wId="FG16_G1_I1">
+                    <Layout fixGrid="false" grid="3" type="INLINE_GROUP" wId="FG16_G1_I1_IG1">
+                        <Field id="0A0001C001A" label="Adózó adószáma" labelPosition="TOP" mandatory="false" readonly="false" searcher="false" type="TEXT" vid="adoszam" webLength="3" wId="FG16_G1_I1_IG1_F1" calculated="false" default="false" help="D_26830.html" irids="3" mask="########-#-##" maxLength="13" metaType="1"/>
+                    </Layout>
+                    <Layout fixGrid="false" grid="3" type="INLINE_GROUP" wId="FG16_G1_I1_IG2">
+                        <Field id="0A0001C003A" label="Jogelőd adószáma" labelPosition="TOP" mandatory="false" readonly="false" searcher="false" type="TEXT" vid="jogelod_adoszam" webLength="3" wId="FG16_G1_I1_IG2_F1" calculated="false" default="false" help="D_26831.html" irids="3" mask="########-#-##" maxLength="13" metaType="1"/>
+                    </Layout>
+                </Layout>
+            </Layout>
+            <Layout type="GROUP" wId="FG16_G2">
+                <Layout grid="10" longLabel="false" type="VERTICAL" wId="FG16_G2_V1">
+                    <Field id="0A0001C004A" label="Adózó / cég neve" labelPosition="TOP" mandatory="false" readonly="false" searcher="false" type="TEXT" vid="nev" webLength="10" wId="FG16_G2_V1_F1" calculated="false" default="false" help="D_23602.html" irids="8" maxLength="80" metaType="1"/>
+                </Layout>
+            </Layout>
+        </FieldGroup>
+        <FieldGroup defaultGroup="false" index="-1" maxCount="0" toggleSwitch="false" type="SIMPLE" fgroupType="EGYENLEG" id="120045" name="Egyenlegek" wId="FG17">
+            <Fid>0A0001A003A</Fid>
+            <Fid>0A0001A005A</Fid>
+            <Fid>0A0001A004A</Fid>
+            <Fid>0A0001A006A</Fid>
+        </FieldGroup>
+        <InputRule irid="1" irule="[A-Z]"/>
+        <InputRule irid="2" irule="[0-9,.]"/>
+        <InputRule irid="3" irule="[0-9]"/>
+        <InputRule irid="4" irule="[0-9+\-,.]"/>
+        <InputRule irid="5" irule="[A-Z0-9]"/>
+        <InputRule irid="6" irule="[A-ZÁÉÍÓÖŐÚÜŰ]"/>
+        <InputRule irid="7" irule="[^0-9]"/>
+        <InputRule irid="8" irule="[\x20-\uFFFF]"/>
+        <InputRule irid="9" irule="[ X]"/>
+        <InputRule irid="10" irule="[0-9+-]"/>
+        <Menu>
+            <MenuItem id="ROOT_MENUITEM" leaf="false" name="Mezők hozzáadása" pos="0" wizard="false">
+                <MenuItem id="120001" leaf="true" name="Azonosító adatok" parentId="ROOT_MENUITEM" pos="1" wizard="false">
+                    <FieldGroupId>120002</FieldGroupId>
+                    <FieldGroupId>120003</FieldGroupId>
+                    <FieldGroupId>120038</FieldGroupId>
+                </MenuItem>
+                <MenuItem help="M_120008.html" id="120008" leaf="true" name="A bevallásban érintett biztosítási szolgáltatások száma" parentId="ROOT_MENUITEM" pos="2" wizard="false">
+                    <FieldGroupId>120009</FieldGroupId>
+                </MenuItem>
+                <MenuItem id="120014" leaf="true" name="Biztosítási adó" parentId="ROOT_MENUITEM" pos="3" wizard="false">
+                    <FieldGroupId>120015</FieldGroupId>
+                    <FieldGroupId>120016</FieldGroupId>
+                </MenuItem>
+                <MenuItem help="M_120051.html" id="120051" leaf="true" name="Biztosítási pótadóelőleg (az adóév tizenkettedik hónap 10. napjáig)" parentId="ROOT_MENUITEM" pos="4" wizard="false">
+                    <FieldGroupId>120053</FieldGroupId>
+                    <FieldGroupId>120056</FieldGroupId>
+                </MenuItem>
+                <MenuItem help="M_120057.html" id="120057" leaf="true" name="Biztosítási pótadó-elszámolás (az adóévet követő első és hetedik hónap utolsó napjáig)" parentId="ROOT_MENUITEM" pos="5" wizard="false">
+                    <FieldGroupId>120058</FieldGroupId>
+                    <FieldGroupId>120059</FieldGroupId>
+                </MenuItem>
+                <MenuItem id="120062" leaf="true" name="A biztosítási pótadó csökkentő tételeinek levezetése (Benyújtandó az állami adó- és vámhatósághoz a pótadóelőleg és pótadóelszámoló bevallásokkal egyidejűleg) " parentId="ROOT_MENUITEM" pos="6" wizard="false">
+                    <FieldGroupId>120063</FieldGroupId>
+                </MenuItem>
+                <MenuItem help="M_120017.html" id="120017" leaf="true" name="Önellenőrzés" parentId="ROOT_MENUITEM" pos="7" wizard="false">
+                    <FieldGroupId>120018</FieldGroupId>
+                    <FieldGroupId>120019</FieldGroupId>
+                    <FieldGroupId>120064</FieldGroupId>
+                    <FieldGroupId>120065</FieldGroupId>
+                </MenuItem>
+            </MenuItem>
+            <TileMenus>
+                <TileMenuItem id="120001"/>
+                <TileMenuItem id="120008"/>
+                <TileMenuItem id="120014"/>
+                <TileMenuItem id="120051"/>
+                <TileMenuItem id="120057"/>
+                <TileMenuItem id="120062"/>
+                <TileMenuItem id="120017"/>
+            </TileMenus>
+        </Menu>
+        <Message id="1" msgLevel="warning">
+            <CalcId>485</CalcId>
+            <CalcId>381</CalcId>
+            <Msg>A "casco biztosítás", a " vagyon- és balesetbiztosítás"  és a kötelező gépjármű-felelősségbiztosítás mezők kötelezően kitöltendőek! Kérjük feltüntetni a 0-át is!  (Hibakód=&lt;M124&gt;)</Msg>
+        </Message>
+        <Message id="2" msgLevel="warning">
+            <CalcId>476</CalcId>
+            <CalcId>424</CalcId>
+            <CalcId>368</CalcId>
+            <Msg>A Biztosítási adó menü / A Biztosítási adó alapja (biztosítási díj) / Casco biztosítási szolgáltatás esetén mezőt kötelező kitölteni, abban az esetben is, ha értéke nulla. Negatív szám esetén használja a  "-" jelet a szám előtt. (Hibakód=&lt;M038&gt;)</Msg>
+        </Message>
+        <Message id="3" msgLevel="warning">
+            <CalcId>280</CalcId>
+            <CalcId>93</CalcId>
+            <Msg>Ha az Azonosító adatok menü / Bevallás jellemzői, javítás (helyesbítés, önellenőrzés) jelölése / Bevallás jellege mező nem önellenőrzés/ismételt önellenőrzés (O), akkor az önellenőrzés mezőt nem lehet kitölteni. (Hibakód=&lt;M046&gt;)</Msg>
+        </Message>
+        <Message id="4" msgLevel="warning">
+            <CalcId>474</CalcId>
+            <CalcId>423</CalcId>
+            <CalcId>422</CalcId>
+            <Msg>A Bevallás jellemzői, javítás (helyesbítés, önellenőrzés) jelölése mezőcsoportban jelölt a "A bevallást a biztosítási pótadóelőlegről nyújtom be" mező. A Biztosítási pótadóelőleg (az adóév tizenkettedik hónap 10. napjáig) menü / A Biztosítási pótadóelőleg alapja / A Bizta tv. szerinti biztosítási szolgáltatás (casco, vagyon- és balesetbiztosítás, kötelező gépjármű-felelősségbiztosítás szolgáltatás) nyújtásából származó biztosítási díj összege mezőt kötelező kitölteni, abban az esetben is, ha értéke nulla. Negatív szám esetén használja a  "-" jelet a szám előtt.  (Hibakód=&lt;M170&gt;)</Msg>
+        </Message>
+        <Message id="5" msgLevel="warning">
+            <CalcId>475</CalcId>
+            <CalcId>444</CalcId>
+            <CalcId>443</CalcId>
+            <Msg>A Biztosítási pótadó-elszámolás (az adóévet követő első és hetedik hónap utolsó napjáig) menü / A Biztosítási pótadó alapja / A Bizta tv. szerinti biztosítási szolgáltatás (casco, vagyon- és balesetbiztosítás, kötelező gépjármű-felelősségbiztosítás szolgáltatás) nyújtásából származó biztosítási díj összege mezőt kötelező kitölteni, abban az esetben is, ha értéke nulla. Negatív szám esetén használja a  "-" jelet a szám előtt.  (Hibakód=&lt;M184&gt;)</Msg>
+        </Message>
+        <Message id="6" msgLevel="warning">
+            <CalcId>477</CalcId>
+            <CalcId>472</CalcId>
+            <CalcId>496</CalcId>
+            <CalcId>497</CalcId>
+            <Msg>Ha jelölte, hogy a biztosítási pótadóelőlegről vagy biztosítási pótadó-elszámolásról nyújtja be a bevallást, akkor lehetősége van jelölni, hogy bevallást nyújt be a 2026. évi biztosítási pótadó csökkentéséről is. Ekkor "A biztosítási pótadó csökkentő tételeinek levezetése (Benyújtandó az állami adó- és vámhatósághoz az adóév tizenkettedik hónap 10. napjáig)" nevű mezőcsoport mezőit is ki kell tölteni. (Hibakód=&lt;M221&gt;)</Msg>
+        </Message>
+        <Message id="7" msgLevel="warning">
+            <CalcId>387</CalcId>
+            <CalcId>386</CalcId>
+            <Msg>Ha a Bevallás jellemzői, javítás (helyesbítés, önellenőrzés) jelölése mezőcsoportban jelölt az önellenőrzés és az, hogy a biztosítási adóról nyújtja be a bevallását, akkor az Önellenőrzés eredményeként kimutatott adó összegének változása mezőcsoportban az "Adókötelezettség változása" mezők és a "Kötelezettség összege" mező közül legalább az egyikben nullától eltérő értéknek kell szerepelnie.  (Hibakód=&lt;M134&gt;)</Msg>
+        </Message>
+        <Message id="8" msgLevel="warning">
+            <CalcId>409</CalcId>
+            <CalcId>407</CalcId>
+            <CalcId>408</CalcId>
+            <Msg>Ha az Azonosító adatok menü / Bevallás jellemzői, javítás (helyesbítés, önellenőrzés) jelölése mezőben jelölte, hogy a biztosítási pótadóelőlegről nyújtja be a bevallást és az Önellenőrzés menü / Önellenőrzés eredményeként kimutatott biztosítási pótadóelőleg összegének változása mező kitöltött, akkor az Azonosító adatok menü / Bevallás jellemzői, javítás (helyesbítés, önellenőrzés) jelölése / Bevallás jellege mezőben az  önellenőrzést "O" jelölni kell. (Hibakód=&lt;M155&gt;)</Msg>
+        </Message>
+        <Message id="9" msgLevel="fatalerror">
+            <CalcId>452</CalcId>
+            <Msg>A biztosítási adóról szóló 2012. évi. CII. törvény 5. § (11) bekezdés alapján a biztosítási pótadó csökkentése kizárólag az adózó állampapír állományának növekedése esetén vehető figyelembe .  (Hibakód=&lt;M218&gt;)</Msg>
+        </Message>
+        <Message id="10" msgLevel="error">
+            <CalcId>461</CalcId>
+            <Msg>A Biztosítási pótadó-elszámolás (az adóévet követő első és hetedik hónap utolsó napjáig) mezőcsoport "Az adóév tizenkettedik hónap 10. napjáig bevallott pótadóelőleg összege" mezőt kötelező kitölteni, abban az esetben is, ha értéke nulla. (Hibakód=&lt;M209&gt;)</Msg>
+        </Message>
+        <Message id="11" msgLevel="error">
+            <CalcId>100001</CalcId>
+            <CalcId>100002</CalcId>
+            <CalcId>100003</CalcId>
+            <Msg>[Nyomtatvány] Verziokontroll=1</Msg>
+        </Message>
+        <Message id="12" msgLevel="fatalerror">
+            <CalcId>43</CalcId>
+            <Msg>Az Azonosító adatok menü / Adózó adószáma mező kötelezően kitöltendő! (Hibakód=&lt;M001&gt;)</Msg>
+        </Message>
+        <Message id="13" msgLevel="error">
+            <CalcId>44</CalcId>
+            <Msg>Az Ön által feltüntetett adószám hibás. / Csoportos áfa (áfa kód = 5), illetve csoportos társasági adó alanyok (áfa kód=6) ezt a bizonylatot nem nyújthatják be. (Hibakód=&lt;1056346/a003&gt;)</Msg>
+        </Message>
+        <Message id="14" msgLevel="error">
+            <CalcId>45</CalcId>
+            <CalcId>50</CalcId>
+            <Msg>Az Azonosító adatok menü / Adózó adatai mezőben az adózó adószáma és a jogelőd adószámának első 8 számjegye nem lehet azonos! (Hibakód=&lt;M006&gt;)</Msg>
+        </Message>
+        <Message id="15" msgLevel="error">
+            <CalcId>46</CalcId>
+            <Msg>Az Azonosító adatok menü / Adózó adatai mezőben hibás a hibásnak minősített bevallás vonalkódja. (Hibakód=&lt;M003&gt;)</Msg>
+        </Message>
+        <Message id="16" msgLevel="warning">
+            <CalcId>47</CalcId>
+            <Msg>Az Azonosító adatok menü / Adózó adatai mezőben a hibásnak minősített bevallás vonalkódja mezőt csak akkor töltse ki, ha hibásan benyújtott 2620 számú bevallásáról értesítő levelet kapott. Javító bevallás esetén a teljes bevallást meg kell ismételni az új adatokkal! (Hibakód=&lt;M023&gt;)</Msg>
+        </Message>
+        <Message id="17" msgLevel="error">
+            <CalcId>48</CalcId>
+            <Msg>Az Azonosító adatok menü / Adózó adatai mezőben nem lehet kitöltött a jogelőd adószáma, ha az adózó adószáma mező üres. (Hibakód=&lt;M129&gt;)</Msg>
+        </Message>
+        <Message id="18" msgLevel="error">
+            <CalcId>49</CalcId>
+            <Msg>Az Ön által feltüntetett adószám hibás. / Csoportos áfa (áfa kód = 5), illetve csoportos társasági adó alanyok (áfa kód=6) ezt a bizonylatot nem nyújthatják be.  (Hibakód=&lt;1056496/q002&gt;)</Msg>
+        </Message>
+        <Message id="19" msgLevel="error">
+            <CalcId>52</CalcId>
+            <Msg>Az Azonosító adatok menü / Adózó adatai mezőben adózó/cég neve kötelezően kitöltendő! (Hibakód=&lt;M004&gt;)</Msg>
+        </Message>
+        <Message id="20" msgLevel="error">
+            <CalcId>51</CalcId>
+            <CalcId>53</CalcId>
+            <CalcId>56</CalcId>
+            <Msg>Az Azonosító adatok menüben a beírt adatok nem kezdődhetnek szóközzel! (Hibakód=&lt;M007&gt;)</Msg>
+        </Message>
+        <Message id="21" msgLevel="error">
+            <CalcId>55</CalcId>
+            <CalcId>59</CalcId>
+            <Msg>Amennyiben az Azonosító adatok menü / Ügyintéző adatai mezőben ügyintéző neve kitöltött, az ügyintéző telefonszámának is kitöltöttnek kell lennie. Fordítva is igaz. (Hibakód=&lt;M121&gt;)</Msg>
+        </Message>
+        <Message id="22" msgLevel="warning">
+            <CalcId>54</CalcId>
+            <CalcId>57</CalcId>
+            <Msg>Kérjük, hogy az Azonosító adatok menü / Ügyintéző adatai mezőben az esetleges későbbi egyeztetések érdekében az ügyintéző neve és telefonszáma adatokat szíveskedjen kitölteni. (Hibakód=&lt;M009&gt;)</Msg>
+        </Message>
+        <Message id="23" msgLevel="error">
+            <CalcId>397</CalcId>
+            <CalcId>398</CalcId>
+            <CalcId>400</CalcId>
+            <Msg>Vagy a biztosítási adót vagy a biztosítási pótadóelőleget vagy a biztosítási pótadó-elszámolást jelölni kell, a három közül azonban csak az egyik jelölhető! (Hibakód=&lt;M150&gt;)</Msg>
+        </Message>
+        <Message id="24" msgLevel="error">
+            <CalcId>394</CalcId>
+            <Msg>Ha jelölte, hogy biztosítási adóról nyújtja be a bevallást, akkor a bevallásban érintett biztosítási szolgáltatások tételszáma, továbbá a biztosítási adó alapja és az adó mértéke mezőket is ki kell tölteni.  (Hibakód=&lt;M147&gt;)</Msg>
+        </Message>
+        <Message id="25" msgLevel="error">
+            <CalcId>395</CalcId>
+            <Msg>Ha jelölte, hogy a biztosítási pótadóelőlegről nyújtja be a bevallást, akkor a biztosítási pótadóelőleg alapja és a biztosítási pótadóelőleg mértéke mezőket is ki kell tölteni. (Hibakód=&lt;M148&gt;)</Msg>
+        </Message>
+        <Message id="26" msgLevel="error">
+            <CalcId>396</CalcId>
+            <Msg>Ha jelölte, hogy a biztosítási pótadó-elszámolásról nyújtja be a bevallást, akkor a biztosítási pótadó-elszámolás alapja és a biztosítási pótadó-elszámolás mértéke mezőket is ki kell tölteni. (Hibakód=&lt;M149&gt;)</Msg>
+        </Message>
+        <Message id="27" msgLevel="error">
+            <CalcId>432</CalcId>
+            <Msg>Ha az Azonosító adatok mezőcsoport / Bevallás jellemzői, javítás (helyesbítés, önellenőrzés) jelölése mezőben azt jelölte, hogy a bevallást a biztosítási pótadó-elszámolásról nyújtja be, akkor szükséges megjelölni azt is, hogy mely esedékességi időpontra vonatkozóan kívánja kitölteni a bevallást. (Hibakód=&lt;M207&gt;)</Msg>
+        </Message>
+        <Message id="28" msgLevel="error">
+            <CalcId>77</CalcId>
+            <CalcId>78</CalcId>
+            <Msg>Az Azonosító adatok menü / Bevallás jellemzői, javítás (helyesbítés, önellenőrzés) jelölése / Bevallási időszak kitöltése kötelező! (Hibakód=&lt;M011&gt;)</Msg>
+        </Message>
+        <Message id="29" msgLevel="error">
+            <CalcId>440</CalcId>
+            <Msg>Azonosító adatok mezőcsoport /  Bevallási időszak a biztosítási pótadóelőleg  vagy a biztosítási pótadó-elszámolás esetén a kezdő dátum 2025.12.31-ét követő dátum lehet.   (Hibakód=&lt;M199&gt;)</Msg>
+        </Message>
+        <Message id="30" msgLevel="error">
+            <CalcId>79</CalcId>
+            <Msg>A bevallási időszak végdátuma nem lehet korábbi, mint a bevallási időszak kezdő dátuma. (Hibakód=&lt;1056316/n018&gt;)</Msg>
+        </Message>
+        <Message id="31" msgLevel="error">
+            <CalcId>367</CalcId>
+            <Msg>Ha a Bevallás jellemzői, javítás (helyesbítés, önellenőrzés) jelölése mezőben azt jelölte, hogy a bevallást a biztosítási adóról nyújtja be, akkor a bevallási időszak hónap megjelölésének egyeznie kell a kezdő és záró időszakban. (Hibakód=&lt;M012&gt;)</Msg>
+        </Message>
+        <Message id="32" msgLevel="warning">
+            <CalcId>403</CalcId>
+            <Msg>Ha az Azonosító adatok menü / Bevallás jellemzői, javítás (helyesbítés, önellenőrzés jelölése mezőben azt jelölte, hogy a bevallást a biztosítási pótadóelőlegről nyújtja be, akkor a Bevallási időszak mező csak 2026.01.01.-2026.11.30. lehet, kivéve akkor, ha a tárgyévben kezdte működését a társaság.  (Hibakód=&lt;M151&gt;)</Msg>
+        </Message>
+        <Message id="33" msgLevel="warning">
+            <CalcId>404</CalcId>
+            <Msg>Ha az Azonosító adatok menü / Bevallás jellemzői, javítás (helyesbítés, önellenőrzés) jelölése mezőben azt jelölte, hogy a bevallást a biztosítási pótadó-elszámolásról nyújtja be, akkor a Bevallási időszak mező csak 20260101-20261231 lehet, kivéve akkor, ha a tárgyévben kezdte működését a társaság.  (Hibakód=&lt;M152&gt;)</Msg>
+        </Message>
+        <Message id="34" msgLevel="error">
+            <CalcId>254</CalcId>
+            <Msg>A bevallás jellege mező értéke O (önellenőrzés), H (helyesbítés) vagy üres lehet.  (Hibakód=&lt;1056493/o009&gt;)</Msg>
+        </Message>
+        <Message id="35" msgLevel="error">
+            <CalcId>83</CalcId>
+            <Msg>Ha az önellenőrzési mezőcsoportban az ismételt önellenőrzés mező kitöltött, akkor a bevallás jellege mező értéke O (önellenőrzés). (Hibakód=&lt;o010&gt;)</Msg>
+        </Message>
+        <Message id="36" msgLevel="error">
+            <CalcId>82</CalcId>
+            <Msg>A bevallás jellege mező értéke O, H vagy üres lehet. (Hibakód=&lt;M144&gt;)</Msg>
+        </Message>
+        <Message id="37" msgLevel="error">
+            <CalcId>382</CalcId>
+            <Msg>Azonosító adatok menü / Bevallás típusa, Bevallás fajtája mezőkben, ha a bevallási időszak vége nem a hónap utolsó napja, akkor a bevallás típusát ki kell tölteni!  (Hibakód=&lt;M114&gt;)</Msg>
+        </Message>
+        <Message id="38" msgLevel="error">
+            <CalcId>85</CalcId>
+            <Msg>Ha a Bevallás fajtája mező kitöltött, akkor a Bevallás típusa mezőnek is kitöltöttnek kell lenni. (Hibakód=&lt;1056435/x040&gt;)</Msg>
+        </Message>
+        <Message id="39" msgLevel="error">
+            <CalcId>247</CalcId>
+            <Msg>Ha az adószám első karaktere 1, 2 vagy 3, akkor a bevallás típusa mező értéke A, B, D, F, M, V, Z vagy üres lehet. (Hibakód=&lt;M142&gt;)</Msg>
+        </Message>
+        <Message id="40" msgLevel="error">
+            <CalcId>87</CalcId>
+            <Msg>Ha az Ön által feltüntetett adószám első számjegye 1, 2, 3 értékű, akkor a bevallás típusa mező értéke csak M, A, F, H, V, B, D, Z vagy üres lehet, a bevallás fajtája mező értéke 1, 2, 3, 4 vagy üres lehet. (Hibakód=&lt;x026&gt;)</Msg>
+        </Message>
+        <Message id="41" msgLevel="error">
+            <CalcId>249</CalcId>
+            <Msg>Ha az adószám első karaktere 1, 2 vagy 3, akkor a bevallás fajtája mező értéke 1, 2, 3, 4 vagy üres lehet. (Hibakód=&lt;M143&gt;)</Msg>
+        </Message>
+        <Message id="42" msgLevel="error">
+            <CalcId>250</CalcId>
+            <Msg>Ha a bevallás típusa A, B, M, Z vagy üres, akkor a bevallás fajtája nem lehet kitöltött. (Hibakód=&lt;M145&gt;)</Msg>
+        </Message>
+        <Message id="43" msgLevel="error">
+            <CalcId>90</CalcId>
+            <Msg>Ha a bevallás típusa F (felszámolás), V (végelszámolás) vagy D (kényszertörlési eljárás), akkor a bevallás fajtáját is ki kell tölteni. (Hibakód=&lt;x013&gt;)</Msg>
+        </Message>
+        <Message id="44" msgLevel="error">
+            <CalcId>92</CalcId>
+            <Msg>Ha a bevallás típusa kódkockában D (kényszertörlési eljárás) jelzés szerepel, akkor a bevallás fajtája mező értéke csak 1, vagy 2 lehet. (Hibakód=&lt;1056498/x044&gt;)</Msg>
+        </Message>
+        <Message id="45" msgLevel="warning">
+            <CalcId>441</CalcId>
+            <Msg>Felhívjuk figyelmét, hogy biztosítási pótadó-elszámolás jelölése esetén, ha a Bevallás típusa és/vagy a Bevallás fajátja mező üres, illetve a Bevallási időszak mezőben feltüntetett időszak vége 2026.12.31., akkor a bevallás kizárólag 2026. december 31-ét követő időpontban nyújtható be.  (Hibakód=&lt;M202&gt;)</Msg>
+        </Message>
+        <Message id="46" msgLevel="error">
+            <CalcId>438</CalcId>
+            <CalcId>473</CalcId>
+            <Msg>Ha a bevallást a biztosítási adóról nyújtja be, akkor a "2025-ben a Biztosítási adóról szóló 2012. évi CII. törvény szerinti összesített adóalap a 20 milliárd forintot elérte" kódkocka egyik értéke kötelezően kiválasztandó! (Hibakód=&lt;M216&gt;)</Msg>
+        </Message>
+        <Message id="47" msgLevel="error">
+            <CalcId>228</CalcId>
+            <Msg>Ha az Azonosító adatok menü / A bevallásban érintett biztosítási szolgáltatások tételszáma / "casco biztosítás" mező tételszáma 0, akkor a Biztosítási adó menü /  "Casco biztosítási szolgáltatás esetén" mező értéke csak 0 lehet. (Hibakód=&lt;M139&gt;)</Msg>
+        </Message>
+        <Message id="48" msgLevel="warning">
+            <CalcId>100</CalcId>
+            <Msg>A biztosítási adó alapját - Casco biztosítási szolgáltatás esetén -  forintban kell kitölteni. Ellenőrizze, hogy a helyes összeget tüntette-e fel! (Hibakód=&lt;M116&gt;)</Msg>
+        </Message>
+        <Message id="49" msgLevel="error">
+            <CalcId>369</CalcId>
+            <Msg>A Biztosítási adó menü / A biztosítási adó alapja (biztosítási díj) / Vagyon- és balesetbiztosítási szolgáltatás esetén mezőt  kötelező kitölteni, abban az esetben is, ha értéke nulla. Negatív szám esetén használja a  "-" jelet a szám előtt. (Hibakód=&lt;M039&gt;)</Msg>
+        </Message>
+        <Message id="50" msgLevel="error">
+            <CalcId>229</CalcId>
+            <Msg>Ha az Azonosító adatok menü /  "vagyon- és balesetbiztosítás" mező tételszáma 0, akkor a Biztosítási adó menü / "Vagyon- és balesetbiztosítási szolgáltatás esetén" mező értéke csak 0 lehet. (Hibakód=&lt;M140&gt;)</Msg>
+        </Message>
+        <Message id="51" msgLevel="warning">
+            <CalcId>101</CalcId>
+            <Msg>A biztosítási adó alapját - Vagyon- és balesetbiztosítási szolgáltatás esetén - forintban kell kitölteni. Ellenőrizze, hogy a helyes összeget tüntette-e fel! (Hibakód=&lt;M117&gt;)</Msg>
+        </Message>
+        <Message id="52" msgLevel="error">
+            <CalcId>376</CalcId>
+            <Msg>A Biztosítási adó menü / A biztosítási adó alapja (biztosítási díj) mező 4. sorában a biztosítási adó alapját  kötelező gépjármű-felelőségbiztosítási szolgáltatás esetén kötelező kitölteni, abban az esetben is, ha értéke nulla. Negatív szám esetén használja a  "-" jelet a szám előtt. (Hibakód=&lt;M045&gt;)</Msg>
+        </Message>
+        <Message id="53" msgLevel="error">
+            <CalcId>240</CalcId>
+            <Msg>Ha az Azonosító adatok menü / "kötelező gépjármű-felelősségbiztosítás" mező tételszáma 0, akkor a Biztosítási adó menü / "Kötelező gépjármű-felelősségbiztosítási szolgáltatás esetén" mező értéke csak 0 lehet. (Hibakód=&lt;M141&gt;)</Msg>
+        </Message>
+        <Message id="54" msgLevel="error">
+            <CalcId>253</CalcId>
+            <CalcId>245</CalcId>
+            <Msg>A kötelező gépjármű-felelősségbiztosítási szolgáltatás után fizetendő adó nem lehet nagyobb, mint a Biztosítási adó menü / A biztosítási adó alapja (biztosítási díj) mező szerinti adóalap  23 %-a. (Hibakód=&lt;M047&gt;)</Msg>
+        </Message>
+        <Message id="55" msgLevel="warning">
+            <CalcId>239</CalcId>
+            <Msg>A Biztosítási adó menü / A biztosítási adó alapja (biztosítási díj) / Kötelező gépjármű-felelősségbiztosítási szolgáltatás esetén  a biztosítási adó alapját  forintban kell kitölteni. Ellenőrizze, hogy a helyes összeget tüntette-e fel! (Hibakód=&lt;M119&gt;)</Msg>
+        </Message>
+        <Message id="56" msgLevel="error">
+            <CalcId>252</CalcId>
+            <Msg>Ha a Biztosítási adó menü / A biztosítási adó alapja (biztosítási díj) / Kötelező gépjármű-felelősségbiztosítási szolgáltatás adóalapja mező kitöltött, akkor az adó összegét kötelező megadni. (Hibakód=&lt;M146&gt;)</Msg>
+        </Message>
+        <Message id="57" msgLevel="warning">
+            <CalcId>426</CalcId>
+            <Msg>A Biztosítási pótadóelőleg (az adóév tizenkettedik hónap 10. napjáig) mezőcsoport / A biztosítási pótadóelőleg mezőben a biztosítási pótadóelőleg alapját forintban kell kitölteni. Ellenőrizze, hogy a helyes összeget tüntette-e fel!  (Hibakód=&lt;M172&gt;)</Msg>
+        </Message>
+        <Message id="58" msgLevel="error">
+            <CalcId>425</CalcId>
+            <Msg>A Biztosítási pótadóelőleg (az adóév tizenkettedik hónap 10. napjáig) mezőcsoport / A Biztosítási pótadóelőleg alapja / A 2014. évi LXXXVIII. törvény 2. melléklete szerinti biztosítási ágazatokba tartozó biztosítási szolgáltatás nyújtásából származó, Bizta tv. szerinti  biztosítási díj összege mezőt kötelező kitölteni, abban az esetben is, ha értéke nulla. Negatív szám esetén használja a  "-" jelet a szám előtt.  (Hibakód=&lt;M171&gt;)</Msg>
+        </Message>
+        <Message id="59" msgLevel="warning">
+            <CalcId>427</CalcId>
+            <Msg>A Biztosítási pótadóelőleg (az adóév tizenkettedik hónap 10. napjáig) mezőcsoport / A biztosítási pótadóelőleg mezőben a biztosítási pótadóelőleg alapját forintban kell kitölteni. Ellenőrizze, hogy a helyes összeget tüntette-e fel!  (Hibakód=&lt;M173&gt;)</Msg>
+        </Message>
+        <Message id="60" msgLevel="warning">
+            <CalcId>442</CalcId>
+            <Msg>A Biztosítási pótadó-elszámolás (az adóévet követő első és hetedik hónap utolsó napjáig) menü / A biztosítási pótadó alapja mezőcsoportban a biztosítási pótadó alapját forintban kell kitölteni. Ellenőrizze, hogy a helyes összeget tüntette-e fel!  (Hibakód=&lt;M186&gt;)</Msg>
+        </Message>
+        <Message id="61" msgLevel="error">
+            <CalcId>445</CalcId>
+            <Msg>A Biztosítási pótadó-elszámolás (az adóévet követő első és hetedik hónap utolsó napjáig) menü / A Biztosítási pótadó alapja / A 2014. évi LXXXVIII. törvény 2. melléklete szerinti biztosítási ágazatokba tartozó biztosítási szolgáltatás nyújtásából származó, Bizta tv. szerinti  biztosítási díj összege mezőt kötelező kitölteni, abban az esetben is, ha értéke nulla. Negatív szám esetén használja a  "-" jelet a szám előtt.  (Hibakód=&lt;M185&gt;)</Msg>
+        </Message>
+        <Message id="62" msgLevel="warning">
+            <CalcId>446</CalcId>
+            <Msg>A Biztosítási pótadó-elszámolás (az adóévet követő első és hetedik hónap utolsó napjáig) menü / A biztosítási pótadó alapja mezőcsoportban a biztosítási pótadó alapját forintban kell kitölteni. Ellenőrizze, hogy a helyes összeget tüntette-e fel! (Hibakód=&lt;M187&gt;)</Msg>
+        </Message>
+        <Message id="63" msgLevel="warning">
+            <CalcId>495</CalcId>
+            <Msg>Ha az adózó élt a Bizta tv. 5. § (4) bekezdésében foglalt csökkentés lehetőségével, akkor A biztosítási pótadó mértéke a 2026-ban kezdődő adóévben mezőcsoport / Az adóév tizenkettedik hónap 10. napjáig bevallott pótadóelőleg összege mezőt a kedvezmény nélkül számított pótadóelőleg összegével (Biztosítási pótadóelőleg menü 5. és a 8.mezőinek együttes összege) szükséges kitölteni.  (Hibakód=&lt;M225&gt;)</Msg>
+        </Message>
+        <Message id="64" msgLevel="error">
+            <CalcId>500</CalcId>
+            <Msg>A biztosítási pótadó csökkentő tételeinek levezetése (Benyújtandó az állami adó- és vámhatósághoz a pótadóelőleg és pótadóelszámoló bevallásokkal egyidejűleg) mezőcsoport / A biztosítási pótadó csökkentő tételeinek levezetése / Az adóév tizenkettedik hónap 10. napjáig bevallott biztosítási pótadó csökkentésének összege mező nem tölthető, ha az adózó a Bevallás jellemzői, javítás (helyesbítés, önellenőrzés) jelölése mezőcsoportban jelölte, hogy a bevallást a biztosítási pótadóelőlegről nyújtja be, mivel annak kitöltése biztosítási pótadó-elszámoló bevallás során szükséges. (Hibakód=&lt;M229&gt;)</Msg>
+        </Message>
+        <Message id="65" msgLevel="error">
+            <CalcId>122</CalcId>
+            <Msg>Ha az Önellenőrzés menü / Önellenőrzés eredményeként kimutatott biztosítási adó összegének változása / Önellenőrzési pótlék összege ezer forintban / a "Kötelezettség összege" mezőben negatív összeg szerepel, az (O) blokkban jelöltnek kell lennie az ismételt önellenőrzés kódkockának. (Hibakód=&lt;M097&gt;)</Msg>
+        </Message>
+        <Message id="66" msgLevel="error">
+            <CalcId>379</CalcId>
+            <Msg>Ha az Önellenőrzés menü / Önellenőrzés eredményeként kimutatott biztosítási adó összegének változása mező kitöltött, akkor az Azonosító adatok menü / Bevallás jellemzői, javítás (helyesbítés, önellenőrzés) jelölése / Bevallás jellege mezőben az  önellenőrzést "O" értékkel jelölni kell.  (Hibakód=&lt;M069&gt;)</Msg>
+        </Message>
+        <Message id="67" msgLevel="error">
+            <CalcId>378</CalcId>
+            <CalcId>431</CalcId>
+            <CalcId>430</CalcId>
+            <Msg>Ha az Önellenőrzés menü / Önellenőrzés eredményeként kimutatott biztosítási adó összegének változása mezők üresek, vagyis kizárólag önellenőrzési pótlékot önellenőriz, akkor az Önellenőrzés menü / Ismételt önellenőrzés mezőben jelölni kell az ismételt önellenőrzés tényét. (Csak ismételt önellenőrzés esetén lehet az önellenőrzési pótlékot módosítani.) (Hibakód=&lt;M068&gt;)</Msg>
+        </Message>
+        <Message id="68" msgLevel="error">
+            <CalcId>377</CalcId>
+            <Msg>Ha az Önellenőrzés menü / Önellenőrzés eredményeként kimutatott biztosítási adó összegének változása / Adókötelezettség változása mező értéke pozitív, akkor az Önellenőrzési pótlék összege ezer forintban / Kötelezettség összege mező értéke nagyobb vagy egyenlő, mint 0. (Hibakód=&lt;M052&gt;)</Msg>
+        </Message>
+        <Message id="69" msgLevel="error">
+            <CalcId>121</CalcId>
+            <Msg>Önellenőrzés esetén, ha az Önellenőrzés menü / Önellenőrzés eredményeként kimutatott biztosítási adó összegének változása / "Adókötelezettség változása" mező értéke negatív, akkor az Önellenőrzési pótlék összege ezer forintban / "Kötelezettség összege" mező 0 vagy üres. Az adózó javára mutatkozó önellenőrzés esetében nem kell önellenőrzési pótlékot felszámítani. (Hibakód=&lt;M123&gt;)</Msg>
+        </Message>
+        <Message id="70" msgLevel="error">
+            <CalcId>359</CalcId>
+            <Msg>Ha az Önellenőrzés mezőcsoport / Önellenőrzés eredményeként kimutatott biztosítási adó összegének változása mező üres, vagyis kizárólag önellenőrzési pótlékot önellenőriz, akkor az Önellenőrzés mezőcsoport / Ismételt önellenőrzés mezőben jelölni kell az ismételt önellenőrzés tényét. (Csak ismételt önellenőrzés esetén lehet az önellenőrzési pótlékot módosítani.) (Hibakód=&lt;M203&gt;)</Msg>
+        </Message>
+        <Message id="71" msgLevel="error">
+            <CalcId>405</CalcId>
+            <Msg>Ha az Önellenőrzés menü / Önellenőrzés eredményeként kimutatott biztosítási pótadóelőleg összegének változása mező üres, vagyis kizárólag önellenőrzési pótlékot önellenőriz, akkor az Önellenőrzés menü / Ismételt önellenőrzés mezőben jelölni kell az ismételt önellenőrzés tényét. (Csak ismételt önellenőrzés esetén lehet az önellenőrzési pótlékot módosítani.) (Hibakód=&lt;M153&gt;)</Msg>
+        </Message>
+        <Message id="72" msgLevel="error">
+            <CalcId>412</CalcId>
+            <Msg>Ha az Önellenőrzés menü / Önellenőrzés eredményeként kimutatott biztosítási pótadóelőleg összegének változása / Adókötelezettség változása mező értéke pozitív, akkor az Önellenőrzési pótlék összege ezer forintban / Kötelezettség összege mező értéke nagyobb vagy egyenlő, mint 0. (Hibakód=&lt;M157&gt;)</Msg>
+        </Message>
+        <Message id="73" msgLevel="error">
+            <CalcId>418</CalcId>
+            <Msg>Ha az Önellenőrzés mezőcsoport / Önellenőrzés eredményeként kimutatott biztosítási pótadóelőleg összegének változása / Önellenőrzési pótlék összege ezer forintban / a "Kötelezettség összege" mezőben negatív összeg szerepel, az (O) blokkban jelöltnek kell lennie az ismételt önellenőrzés kódkockának, és a 6. sor nem tartalmazhat adatot. (Hibakód=&lt;M165&gt;)</Msg>
+        </Message>
+        <Message id="74" msgLevel="error">
+            <CalcId>420</CalcId>
+            <Msg>Önellenőrzés esetén, ha az Önellenőrzés mezőcsoport / Önellenőrzés eredményeként kimutatott biztosítási pótadóelőleg összegének változása / "Adókötelezettség változása" mező értéke negatív, akkor az Önellenőrzési pótlék összege ezer forintban / "Kötelezettség összege" mező 0 vagy üres. Az adózó javára mutatkozó önellenőrzés esetében nem kell önellenőrzési pótlékot felszámítani. (Hibakód=&lt;M167&gt;)</Msg>
+        </Message>
+        <Message id="75" msgLevel="error">
+            <CalcId>414</CalcId>
+            <Msg>Ha biztosítási pótadóelőleget érintő önellenőrzést jelölt, akkor az "Adókötelezettség változása" mező és a "Kötelezettség összege" mező közül legalább az egyik sorban nullától eltérő értéknek kell szerepelnie. (Hibakód=&lt;M159&gt;)</Msg>
+        </Message>
+        <Message id="76" msgLevel="error">
+            <CalcId>406</CalcId>
+            <Msg>Ha az Önellenőrzés menü / Önellenőrzés eredményeként kimutatott biztosítási pótadó-elszámolás összegének változása mező üres, vagyis kizárólag önellenőrzési pótlékot önellenőriz, akkor az Önellenőrzés menü / Ismételt önellenőrzés mezőben jelölni kell az ismételt önellenőrzés tényét. (Csak ismételt önellenőrzés esetén lehet az önellenőrzési pótlékot módosítani.) (Hibakód=&lt;M154&gt;)</Msg>
+        </Message>
+        <Message id="77" msgLevel="error">
+            <CalcId>410</CalcId>
+            <CalcId>411</CalcId>
+            <Msg>Ha az Azonosító adatok menü / Bevallás jellemzői, javítás (helyesbítés, önellenőrzés) jelölése mezőben jelölte, hogy a biztosítási pótadó-elszámolásról nyújtja be a bevallást és az Önellenőrzés menü / Önellenőrzés eredményeként kimutatott biztosítási pótadó-elszámolás összegének változása mező kitöltött, akkor az Azonosító adatok menü / Bevallás jellemzői, javítás (helyesbítés, önellenőrzés) jelölése / Bevallás jellege mezőben az  önellenőrzést "O" jelölni kell.  (Hibakód=&lt;M156&gt;)</Msg>
+        </Message>
+        <Message id="78" msgLevel="error">
+            <CalcId>413</CalcId>
+            <Msg>Ha az Önellenőrzés menü / Önellenőrzés eredményeként kimutatott biztosítási pótadó-elszámolás összegének változása / Adókötelezettség változása mező értéke pozitív, akkor az Önellenőrzési pótlék összege ezer forintban / Kötelezettség összege mező értéke nagyobb vagy egyenlő, mint 0. (Hibakód=&lt;M158&gt;)</Msg>
+        </Message>
+        <Message id="79" msgLevel="error">
+            <CalcId>419</CalcId>
+            <Msg>Ha az Önellenőrzés mezőcsoport / Önellenőrzés eredményeként kimutatott biztosítási pótadó-elszámolás összegének változása / Önellenőrzési pótlék összege ezer forintban / a "Kötelezettség összege" mezőben negatív összeg szerepel, az (O) blokkban jelöltnek kell lennie az ismételt önellenőrzés kódkockának, és a 8. sor nem tartalmazhat adatot. (Hibakód=&lt;M166&gt;)</Msg>
+        </Message>
+        <Message id="80" msgLevel="error">
+            <CalcId>421</CalcId>
+            <Msg>Önellenőrzés esetén, ha az Önellenőrzés mezőcsoport / Önellenőrzés eredményeként kimutatott biztosítási pótadó-elszámolás összegének változása / "Adókötelezettség változása" mező értéke negatív, akkor az Önellenőrzési pótlék összege ezer forintban / "Kötelezettség összege" mező 0 vagy üres. Az adózó javára mutatkozó önellenőrzés esetében nem kell önellenőrzési pótlékot felszámítani. (Hibakód=&lt;M168&gt;)</Msg>
+        </Message>
+        <Message id="81" msgLevel="error">
+            <CalcId>415</CalcId>
+            <Msg>Ha biztosítási pótadó-elszámolást érintő önellenőrzést jelölt, akkor az "Adókötelezettség változása" mező és a "Kötelezettség összege" mező közül legalább az egyik sorban nullától eltérő értéknek kell szerepelnie. (Hibakód=&lt;M160&gt;)</Msg>
+        </Message>
+        <Message id="82" msgLevel="error">
+            <CalcId>115</CalcId>
+            <Msg>Önellenőrzés esetén a casco biztosítási szolgáltatás utáni adókötelezettség változása egyenlő az eredeti  és a módosított adókötelezettség különbözetével. (A program automatikusan kiszámolja.)  (Hibakód=&lt;M078&gt;)</Msg>
+        </Message>
+        <Message id="83" msgLevel="error">
+            <CalcId>116</CalcId>
+            <Msg>Önellenőrzés esetén a vagyon- és balesetbiztosítási szolgáltatás utáni adókötelezettség változása egyenlő az eredeti  és a módosított adókötelezettség különbözetével. (A program automatikusan kiszámolja.)  (Hibakód=&lt;M079&gt;)</Msg>
+        </Message>
+        <Message id="84" msgLevel="error">
+            <CalcId>102</CalcId>
+            <Msg>A Biztosítási adó menü / A biztosítási adó alapja (biztosítási díj) / Adó alapja összesen casco, vagyon- és balesetbiztosítási szolgáltatás esetén mező +- összege = a +- Casco biztosítási szolgáltatás és a +- Vagyon- és balesetbiztosítási szolgáltatás együttes összegével. (Hibakód=&lt;M087&gt;)</Msg>
+        </Message>
+        <Message id="85" msgLevel="error">
+            <CalcId>242</CalcId>
+            <Msg>Önellenőrzés esetén a kötelező gépjármű-felelősségbiztosítási szolgáltatás utáni adókötelezettség változása egyenlő az eredeti  és a módosított adókötelezettség különbözetével. (A program automatikusan kiszámolja.)  (Hibakód=&lt;M104&gt;)</Msg>
+        </Message>
+        <Message id="86" msgLevel="error">
+            <CalcId>255</CalcId>
+            <Msg>A Biztosítási adó menü / Az adó mértéke / Adó összesen ezer forintra kerekítve mező értéke megegyezik a Casco biztosítási, a Vagyon- és balesetbiztosítási és a  Kötelező gépjármű-felelősségbiztosítási szolgáltatás után fizetendő adók együttes összegével ezer forintra kerekítve. (A program automatikusan kiszámolja.) (Hibakód=&lt;M082&gt;)</Msg>
+        </Message>
+        <Message id="87" msgLevel="error">
+            <CalcId>256</CalcId>
+            <Msg>Casco biztosítási szolgáltatás esetén önellenőrzéskor a módosított adókötelezettség összege egyenlő a casco biztosítási szolgáltatások utáni  fizetendő adók összegével. (Hibakód=&lt;M085&gt;)</Msg>
+        </Message>
+        <Message id="88" msgLevel="error">
+            <CalcId>257</CalcId>
+            <Msg>Vagyon- és balesetbiztosítási szolgáltatás esetén önellenőrzéskor a módosított adókötelezettség összege egyenlő a Vagyon- és balesetbiztosítási szolgáltatások utáni  fizetendő adók összegével. (Hibakód=&lt;M086&gt;)</Msg>
+        </Message>
+        <Message id="89" msgLevel="error">
+            <CalcId>258</CalcId>
+            <Msg>Kötelező gépjármű-felelősségbiztosítási szolgáltatás esetén a módosított adókötelezettség összege egyenlő a Kötelező gépjármű-felelősségbiztosítási szolgáltatás után fizetendő adó összegével. (Hibakód=&lt;M091&gt;)</Msg>
+        </Message>
+        <Message id="90" msgLevel="error">
+            <CalcId>358</CalcId>
+            <Msg>Futtassa a számított mezők újraszámítását! (Hibakód=&lt;1056362/w010&gt;)</Msg>
+        </Message>
+        <Message id="91" msgLevel="error">
+            <CalcId>117</CalcId>
+            <Msg>Az Önellenőrzés menü / Önellenőrzés eredményeként kimutatott biztosítási adó összegének változása / Önellenőrzés esetén az adókötelezettség változása összesen ezer forintra kerekítve mező esetén a cascó biztosítási szolgáltatás, a vagyon- és balesetbiztosítási szolgáltatás és a kötelező gépjármű-felelősségbiztosítási szolgáltatás utáni adókötelezettség változása egyenlő az eredeti  és a módosított adókötelezettség különbözetével ezer forintra kerekítve. (A program automatikusan kiszámolja.)  (Hibakód=&lt;M081&gt;)</Msg>
+        </Message>
+        <Message id="92" msgLevel="error">
+            <CalcId>380</CalcId>
+            <Msg>Ha az Azonosító adatok menü / Bevallás jellemzői, javítás (helyesbítés, önellenőrzés) jelölése mezőben azt választotta, hogy a bevallást a biztosítási adóról nyújtja be, akkor "A bevallásban érintett biztosítási szolgáltatások száma összesen" mezőt is ki kell tölteni. "A bevallásban érintett biztosítási szolgáltatások száma összesen" = "a) casco biztosítás", +  "b) vagyon- és balesetbiztosítás", + c) kötelező gépjármű-felelősségbiztosítás darabszáma. (A program automatikusan kiszámolja.) (Hibakód=&lt;M076&gt;)</Msg>
+        </Message>
+        <Message id="93" msgLevel="error">
+            <CalcId>374</CalcId>
+            <Msg>Befizetendő adó keletkezik, ha a 215-ös adónemen az önellenőrzési pótlék összege pozitív. (Hibakód=&lt;W003&gt;)</Msg>
+        </Message>
+        <Message id="94" msgLevel="error">
+            <CalcId>375</CalcId>
+            <Msg>Visszaigényelhető adó keletkezik, ha a 215-ös adónemen az önellenőrzési pótlék összege negatív. (Hibakód=&lt;W004&gt;)</Msg>
+        </Message>
+        <Message id="95" msgLevel="error">
+            <CalcId>389</CalcId>
+            <Msg>A Biztosítási adó menü / Az adó mértéke mezőben Casco biztosítási szolgáltatás esetén az adó mértéke a tárgyidőszak adóalapja 250 millió forintot meg nem haladó része után az adóalap 3,75%-a abban az esetben, ha a 2025. évi adóalap a 20 milliárd forintot nem érte el. (A mező kiszámítása a programmal történik.) Negatív szám esetén "-" jel alkalmazandó. (Hibakód=&lt;M040&gt;)</Msg>
+        </Message>
+        <Message id="96" msgLevel="error">
+            <CalcId>388</CalcId>
+            <Msg>A Biztosítási adó menü / A biztosítási adó alapja (biztosítási díj) / Casco biztosítási szolgáltatás esetén az adó mértéke a tárgyidőszak adóalapja 250 millió forintot meghaladó, de 1 milliárd 750 millió forintot meg nem haladó része után az adóalap 7,5%-a abban az esetben, ha a 2025. évi adóalap a 20 milliárd forintot nem érte el. (A mező kiszámítása a programmal történik.) Negatív szám esetén "-" jel alkalmazandó. (Hibakód=&lt;M042&gt;)</Msg>
+        </Message>
+        <Message id="97" msgLevel="error">
+            <CalcId>390</CalcId>
+            <Msg>A Biztosítási adó menü / Az adó mértéke mezőben Casco biztosítási szolgáltatás esetén az adó mértéke a tárgyidőszak adóalapja 1 milliárd 750 millió forintot meghaladó része után az adóalap 15%-a abban az esetben, ha a 2025. évi adóalap a 20 milliárd forintot nem érte el, vagy a tárgyidőszak adóalapja 15%-a, ha a 2025. évi adóalap a 20 milliárd forintot elérte vagy meghaladta. Negatív szám esetén "-" jel alkalmazandó. (Hibakód=&lt;M044&gt;)</Msg>
+        </Message>
+        <Message id="98" msgLevel="error">
+            <CalcId>391</CalcId>
+            <Msg>A Biztosítási adó menü / Az adó mértéke / Vagyon és balesetbiztosítási szolgáltatás esetén mezőben az adó mértéke a tárgyidőszak adóalapjának 250 millió forintot meg nem haladó része után az adóalap 2,5%-a abban az esetben, ha a 2025. évi adóalap a 20 milliárd forintot nem érte el. (A mező kiszámítása a programmal történik.) Negatív szám esetén "-" jel alkalmazandó.   (Hibakód=&lt;M088&gt;)</Msg>
+        </Message>
+        <Message id="99" msgLevel="error">
+            <CalcId>392</CalcId>
+            <Msg>A Biztosítási adó menü / Az adó mértéke / Vagyon és balesetbiztosítási szolgáltatás esetén mezőben az adó mértéke a tárgyidőszak adóalapja 250 millió forintot meghaladó, de 1 milliárd 750 millió forintot meg nem haladó része után az adóalap 5 %-a abban az esetben, ha a 2025. évi adóalap a 20 milliárd forintot nem érte el. (A mező kiszámítása a programmal történik.) Negatív szám esetén "-" jel alkalmazandó.  (Hibakód=&lt;M089&gt;)</Msg>
+        </Message>
+        <Message id="100" msgLevel="error">
+            <CalcId>393</CalcId>
+            <Msg>A Biztosítási adó menü / Az adó mértéke / Vagyon és balesetbiztosítási szolgáltatás esetén mezőben az adó mértéke a tárgyidőszak adóalapja 1 milliárd 750 millió forintot meghaladó része után az adóalap 10%-a abban az esetben, ha a 2025. évi adóalap a 20 milliárd forintot nem érte el, vagy a tárgyidőszak adóalapja 10%-a, ha a 2025. évi adóalap a 20 milliárd forintot elérte vagy meghaladta. Az utóbbi esetben a 14 és 15 sorok nem tölthetőek ki! (A mező kiszámítása a programmal történik.) Negatív szám esetén "-" jel alkalmazandó. (Hibakód=&lt;M090&gt;)</Msg>
+        </Message>
+        <Message id="101" msgLevel="error">
+            <CalcId>372</CalcId>
+            <Msg>Befizetendő adó keletkezik a 200-as adónemen alapbevallás vagy önellenőrzés esetén, ha a biztosítási adó összege pozitív. (Hibakód=&lt;W001&gt;)</Msg>
+        </Message>
+        <Message id="102" msgLevel="error">
+            <CalcId>373</CalcId>
+            <Msg>Visszaigényelhető adó keletkezik a 200-as adónemen alapbevallás vagy önellenőrzés esetén, ha a biztosítási adó összege negatív. (Hibakód=&lt;W002&gt;)</Msg>
+        </Message>
+        <Message id="103" msgLevel="error">
+            <CalcId>416</CalcId>
+            <Msg>Biztosítási pótadóelőleg önellenőrzése esetén az adókötelezettség változása ezer forintra kerekítve / adókötelezettség változása mező értéke egyenlő az eredeti  és a módosított adókötelezettség különbözetével. (A program automatikusan kiszámolja.)  (Hibakód=&lt;M161&gt;)</Msg>
+        </Message>
+        <Message id="104" msgLevel="error">
+            <CalcId>417</CalcId>
+            <Msg>Biztosítási pótadó-elszámolás önellenőrzése esetén az adókötelezettség változása ezer forintra kerekítve / adókötelezettség változása mező értéke egyenlő az eredeti  és a módosított adókötelezettség különbözetével. (A program automatikusan kiszámolja.)  (Hibakód=&lt;M162&gt;)</Msg>
+        </Message>
+        <Message id="105" msgLevel="error">
+            <CalcId>428</CalcId>
+            <Msg>Biztosítási pótadóelőleg önellenőrzéskor a módosított adókötelezettség összege egyenlő a Biztosítási pótadóelőleg (az adóév tizenkettedik hónap 10. napjáig) mezőcsoport / Az adóév tizenkettedik hónap 10. napjáig az adóév első tizenegy hónapjára vonatkozó Bizta tv. 4. § (2) bekezdés szerinti adóalap alapulvételével számított pótadóelőleg / Fizetendő pótadóelőleg összege ezer forintra kerekített összegével. (Hibakód=&lt;M197&gt;)</Msg>
+        </Message>
+        <Message id="106" msgLevel="error">
+            <CalcId>429</CalcId>
+            <Msg>Biztosítási pótadó-elszámolás önellenőrzéskor a módosított adókötelezettség összege egyenlő a Biztosítási pótadó-elszámolás (az adóévet követő első és hetedik hónap utolsó napjáig) mezőcsoport / A biztosítási pótadó-elszámolás mértéke a 2026-ban kezdődő adóévben / Fizetendő pótadó összege mezőben szereplő összeg ezer forintra kerekített összegével (11. sor).  (Hibakód=&lt;M198&gt;)</Msg>
+        </Message>
+        <Message id="107" msgLevel="error">
+            <CalcId>447</CalcId>
+            <Msg>A Biztosítási pótadóelőleg (az adóév tizenkettedik hónap 10. napjáig) mezőcsoport / A biztosítási pótadóelőleg az 5. sor a 3., 4. sorok összevont összegét tartalmazza. Az adóév tizenkettedik hónap 10. napjáig az adóév első tizenegy hónapjára vonatkozó Bizta tv. 4. § (2) bekezdés szerinti adóalap alapulvételével számított pótadóelőleg. (Hibakód=&lt;M177&gt;)</Msg>
+        </Message>
+        <Message id="108" msgLevel="error">
+            <CalcId>448</CalcId>
+            <Msg>A Biztosítási pótadóelőleg (az adóév tizenkettedik hónap 10. napjáig) mezőcsoport / A biztosítási pótadóelőleg mezőben a 8. sor a 6., 7. sorok összevont összegét tartalmazza. Az adóév tizenkettedik hónap 10. napjáig az adóév első tizenegy hónapjára vonatkozó Bizta tv. 4. § (2) bekezdés szerinti adóalap alapulvételével számított pótadóelőleg. (Hibakód=&lt;M178&gt;)</Msg>
+        </Message>
+        <Message id="109" msgLevel="error">
+            <CalcId>449</CalcId>
+            <Msg>A Biztosítási pótadó (az adóévet követő első és hetedik hónap utolsó napjáig) menü / A biztosítási pótadó mértéke a 2026-ban kezdődő adóévben mezőcsoportban az 5. sor a 3., 4., sorok együttes összegét tartalmazza.. (Hibakód=&lt;M191&gt;)</Msg>
+        </Message>
+        <Message id="110" msgLevel="error">
+            <CalcId>450</CalcId>
+            <Msg>A Biztosítási pótadó-elszámolás (az adóévet követő első és hetedik hónap utolsó napjáig) menü / A biztosítási pótadó mértéke a 2026-ban kezdődő adóévben mezőcsoportban a 10. sor a 5. és 8. sorok együttes összeg és a 9. sorban, valamint a 12. sorban  szereplő összeg különbözetét tartalmazza. A 10. sor adatát ezer forintra kerekítve kell megadni. (Hibakód=&lt;M196&gt;)</Msg>
+        </Message>
+        <Message id="111" msgLevel="error">
+            <CalcId>451</CalcId>
+            <Msg>A biztosítási pótadó csökkentő tételeinek levezetése (Benyújtandó az állami adó- és vámhatósághoz az adóév tizenkettedik hónap 10. napjáig) mezőcsoport / A biztosítási pótadó csökkentő tételeinek levezetése / A biztosító állampapír állományának változása mező értéke ugyanezen mezőcsoportban található 1. és 2. mező különbözetének az összege. A 3. sor adatát ezer forintra kerekítve kell megadni. (Hibakód=&lt;M217&gt;)</Msg>
+        </Message>
+        <Message id="112" msgLevel="error">
+            <CalcId>453</CalcId>
+            <Msg>A Biztosítási pótadóelőleg (az adóév tizenkettedik hónap 10. napjáig) mezőcsoport / A biztosítási pótadóelőleg mértéke mezőben a Bizta tv. szerinti biztosítási szolgáltatás nyújtásából származó biztosítási díj összegének 48 milliárd forintot meg nem haladó része után az adóalap 3 százaléka a biztosítási pótadóelőleg mértéke.  (A mező kiszámítása a programmal történik.) Negatív szám esetén "-" jel alkalmazandó. Az adóév tizenkettedik hónap 10. napjáig az adóév első tizenegy hónapjára vonatkozó Bizta tv. 4. § (2) bekezdés szerinti adóalap alapulvételével számított pótadóelőleg. (Hibakód=&lt;M174&gt;)</Msg>
+        </Message>
+        <Message id="113" msgLevel="error">
+            <CalcId>456</CalcId>
+            <Msg>A Biztosítási pótadó-elszámolás (az adóévet követő első és hetedik hónap utolsó napjáig) menü / A biztosítási pótadó mértéke a 2026-ban kezdődő adóévben mezőcsoportban a 8. sor a  6., 7. sorok együttes összegét tartalmazza. (Hibakód=&lt;M192&gt;)</Msg>
+        </Message>
+        <Message id="114" msgLevel="error">
+            <CalcId>459</CalcId>
+            <Msg>A Biztosítási pótadó-elszámolás (az adóévet követő első és hetedik hónap utolsó napjáig) mezőcsoport / A biztosítási pótadó mértéke a 2026-ban kezdődő adóévben mezőcsoportban  a  11. sor a 10. sor alapján kiszámított összeg 50 %-át tartalmazza. A 11. sor adatát ezer forintra kerekítve kell megadni. (Hibakód=&lt;M206&gt;)</Msg>
+        </Message>
+        <Message id="115" msgLevel="error">
+            <CalcId>462</CalcId>
+            <Msg>A Biztosítási pótadóelőleg (az adóév tizenkettedik hónap 10. napjáig) mezőcsoport / A biztosítási pótadóelőleg mértéke mezőben a Bizta tv. szerinti biztosítási szolgáltatás nyújtásából származó biztosítási díj összegének 48 milliárd forintot meghaladó része után az adóalap 14 százaléka a biztosítási pótadóelőleg mértéke. (A mező kiszámítása a programmal történik.) Negatív szám esetén "-" jel alkalmazandó. Az adóév tizenkettedik hónap 10. napjáig az adóév első tizenegy hónapjára vonatkozó Bizta tv. 4. § (2) bekezdés szerinti adóalap alapulvételével számított pótadóelőleg.  (Hibakód=&lt;M176&gt;)</Msg>
+        </Message>
+        <Message id="116" msgLevel="error">
+            <CalcId>465</CalcId>
+            <Msg>A Biztosítási pótadóelőleg (az adóév tizenkettedik hónap 10. napjáig) mezőcsoport / Fizetendő pótadóelőleg összege mezőben az 5. és a 8. sorok együttes összege, csökkentve a 9. sor összegével. A 10. sor adatát ezer forintra kerekítve kell megadni. (Hibakód=&lt;M222&gt;)</Msg>
+        </Message>
+        <Message id="117" msgLevel="error">
+            <CalcId>469</CalcId>
+            <Msg>Ha az adózó a Bevallás jellemzői, javítás (helyesbítés, önellenőrzés) jelölése mezőcsoportban jelölte, hogy a bevallást a biztosítási pótadóelőlegről nyújtja be, akkor A biztosítási pótadó csökkentő tételeinek levezetése (Benyújtandó az állami adó- és vámhatósághoz a pótadóelőleg és pótadóelszámoló bevallásokkal egyidejűleg) mezőcsoport / A biztosítási pótadó csökkentő tételeinek levezetése / A biztosítási pótadó csökkentésének összege mező értéke "A biztosító állampapír állományának változása" elnevezésű mező értékének 60 %-a, de legfeljebb a Biztosítási pótadóelőleg (az adóév tizenkettedik hónap 10. napjáig) mezőcsoport 5. mezőjében szereplő érték 40 százaléka és ugyanezen mezőcsoport 8. mezőjében szereplő érték együttes összege. A 4. sor adatát ezer forintra kerekítve kell megadni. Ha az adózó a Bevallás jellemzői, javítás (helyesbítés, önellenőrzés) jelölése mezőcsoportban jelölte, hogy a bevallást a biztosítási pótadó-elszámolásról nyújtja be, akkor A biztosítási pótadó csökkentő tételeinek levezetése (Benyújtandó az állami adó- és vámhatósághoz a pótadóelőleg és pótadóelszámoló bevallásokkal egyidejűleg) mezőcsoport / A biztosítási pótadó csökkentő tételeinek levezetése / A biztosítási pótadó csökkentésének összege mező értéke "A biztosító állampapír állományának változása" elnevezésű mező értékének 60 %-a, de legfeljebb a biztosítási pótadó mértéke a 2026-ban kezdődő adóévben mezőcsoport 5. mezőjében szereplő érték 40 százaléka és ugyanezen mezőcsoport 8. mezőjében szereplő érték együttes összege. A 4. sor adatát ezer forintra kerekítve kell megadni. (Hibakód=&lt;M219&gt;)</Msg>
+        </Message>
+        <Message id="118" msgLevel="error">
+            <CalcId>478</CalcId>
+            <Msg>A Biztosítási pótadóelőleg (az adóév tizenkettedik hónap 10. napjáig) mezőcsoport / A biztosítási pótadóelőleg mezőben a 2014. évi LXXXVIII. törvény 2. melléklete szerinti biztosítási ágazatokba tartozó biztosítási szolgáltatás nyújtásából származó, Bizta tv. szerinti biztosítási díj összegének 48 milliárd forintot meg nem haladó része után 2 százalék a biztosítási pótadóelőleg mértéke. (A mező kiszámítása a programmal történik.) Negatív szám esetén "-" jel alkalmazandó. Az adóév tizenkettedik hónap 10. napjáig az adóév első tizenegy hónapjára vonatkozó Bizta tv. 4. § (2) bekezdés szerinti adóalap alapulvételével számított pótadóelőleg.  (Hibakód=&lt;M179&gt;)</Msg>
+        </Message>
+        <Message id="119" msgLevel="error">
+            <CalcId>479</CalcId>
+            <Msg>A Biztosítási pótadóelőleg (az adóév tizenkettedik hónap 10. napjáig) mezőcsoport / A biztosítási pótadóelőleg mezőben a 2014. évi LXXXVIII. törvény 2. melléklete szerinti biztosítási ágazatokba tartozó biztosítási szolgáltatás nyújtásából származó, Bizta tv. szerinti biztosítási díj összegének 48 milliárd forintot meghaladó része után 6 százalék a biztosítási pótadóelőleg mértéke. (A mező kiszámítása a programmal történik.) Negatív szám esetén "-" jel alkalmazandó.  (Hibakód=&lt;M181&gt;)</Msg>
+        </Message>
+        <Message id="120" msgLevel="error">
+            <CalcId>480</CalcId>
+            <Msg>Biztosítási pótadóelőleg (az adóév tizenkettedik hónap 10. napjáig) mezőcsoport / A biztosítási pótadó csökkentésének összege megegyezik a "A biztosítási pótadó csökkentő tételeinek levezetése (Benyújtandó az állami adó- és vámhatósághoz az adóév tizenkettedik hónap 10. napjáig)" mezőcsoport / A biztosítási pótadó csökkentésének összege mezőjének értékével. (Hibakód=&lt;M220&gt;)</Msg>
+        </Message>
+        <Message id="121" msgLevel="error">
+            <CalcId>481</CalcId>
+            <Msg>A Biztosítási pótadó-elszámolás (az adóévet követő első és hetedik hónap utolsó napjáig) menü / A biztosítási pótadó mértéke a 2026-ban kezdődő adóévben mezőcsoport / A Bizta tv. szerinti biztosítási szolgáltatás nyújtásából származó biztosítási díj összegének 48 milliárd forintot meg nem haladó része után az adóalap 3 százaléka a biztosítási pótadó mértéke. (A mező kiszámítása a programmal történik.) Negatív szám esetén "-" jel alkalmazandó.  (Hibakód=&lt;M188&gt;)</Msg>
+        </Message>
+        <Message id="122" msgLevel="error">
+            <CalcId>482</CalcId>
+            <Msg>A Biztosítási pótadó-elszámolás (az adóévet követő első és hetedik hónap utolsó napjáig) menü / A biztosítási pótadó mértéke a 2026-ban kezdődő adóévben mezőcsoport / a Bizta tv. szerinti biztosítási szolgáltatás nyújtásából származó biztosítási díj összegének 48 milliárd forintot meghaladó része után az adóalap 14 százaléka a biztosítási pótadó mértéke. (A mező kiszámítása a programmal történik.) Negatív szám esetén "-" jel alkalmazandó.  (Hibakód=&lt;M189&gt;)</Msg>
+        </Message>
+        <Message id="123" msgLevel="error">
+            <CalcId>483</CalcId>
+            <Msg>A Biztosítási pótadó-elszámolás (az adóévet követő első és hetedik hónap utolsó napjáig) menü / A biztosítási pótadó mértéke a 2026-ban kezdődő adóévben mezőcsoportban a 2014. évi LXXXVIII. törvény 2. melléklete szerinti biztosítási ágazatokba tartozó biztosítási szolgáltatás nyújtásából származó, Bizta tv. szerinti biztosítási díj összegének 48 milliárd forintot meg nem haladó része után 2 százalék a biztosítási pótadó mértéke. (A mező kiszámítása a programmal történik.) Negatív szám esetén "-" jel alkalmazandó.  (Hibakód=&lt;M193&gt;)</Msg>
+        </Message>
+        <Message id="124" msgLevel="error">
+            <CalcId>484</CalcId>
+            <Msg>A Biztosítási pótadó-elszámolás (az adóévet követő első és hetedik hónap utolsó napjáig) menü / A biztosítási pótadó mértéke a 2026-ban kezdődő adóévben mezőcsoportban a 2014. évi LXXXVIII. törvény 2. melléklete szerinti biztosítási ágazatokba tartozó biztosítási szolgáltatás nyújtásából származó, Bizta tv. szerinti biztosítási díj összegének 48 milliárd forintot meghaladó része után 6 százalék a biztosítási pótadó mértéke. (A mező kiszámítása a programmal történik.) Negatív szám esetén "-" jel alkalmazandó.  (Hibakód=&lt;M195&gt;)</Msg>
+        </Message>
+        <Message id="125" msgLevel="error">
+            <CalcId>498</CalcId>
+            <Msg>Biztosítási pótadó-elszámolás (az adóévet követő első és hetedik hónap utolsó napjáig) menü / A biztosítási pótadó mértéke a 2026-ban kezdődő adóévben mezőcsoport / Az adóév tizenkettedik hónapjára eső kedvezmény összege mező megegyezik a "A biztosítási pótadó csökkentő tételeinek levezetése (Benyújtandó az állami adó- és vámhatósághoz pótadóelőleg és pótadóelszámoló bevallásokkal egyidejűleg)" mezőcsoport / Az adóév tizenkettedik hónapjára eső kedvezmény összege mezőjének értékével. (Hibakód=&lt;M226&gt;)</Msg>
+        </Message>
+        <Message id="126" msgLevel="error">
+            <CalcId>499</CalcId>
+            <Msg>A biztosítási pótadó csökkentő tételeinek levezetése (Benyújtandó az állami adó- és vámhatósághoz a pótadóelőleg és pótadóelszámoló bevallásokkal egyidejűleg) mezőcsoport / A biztosítási pótadó csökkentő tételeinek levezetése / Az adóév tizenkettedik hónapjára eső kedvezmény összege mező értéke ugyanezen mezőcsoport a biztosítási pótadó csökkentésének összege mező és az adóév tizenkettedik hónap 10. napjáig bevallott biztosítási pótadó csökkentésének összege mező különbözete. A mező nem tartalmaz adatot, ha az adózó a Bevallás jellemzői, javítás (helyesbítés, önellenőrzés) jelölése mezőcsoportban jelölte, hogy a bevallást a biztosítási pótadóelőlegről nyújtja be, mivel annak kiszámítása a biztosítási pótadó-elszámoló bevallás során szükséges. A 8. sor adatát ezer forintra kerekítve kell megadni. (Hibakód=&lt;M230&gt;)</Msg>
+        </Message>
+        <Message id="127" msgLevel="error">
+            <CalcId>501</CalcId>
+            <Msg>Ha az adózó a Bevallás jellemzői, javítás (helyesbítés, önellenőrzés) jelölése mezőcsoportban jelölte, hogy a bevallást a biztosítási pótadóelőlegről nyújtja be, akkor A biztosítási pótadó csökkentő tételeinek levezetése (Benyújtandó az állami adó- és vámhatósághoz a pótadóelőleg és pótadóelszámoló bevallásokkal egyidejűleg) mezőcsoport / A biztosítási pótadó csökkentő tételeinek levezetése / Az adóévre vonatkozóan a Biztosítási adóról szóló 2012. évi CII. törvény 5. § (3) bekezdés a) pontja szerinti adómértékkel számított fizetendő adó 40 százaléka és a (3) bekezdés b) pontja szerinti adómértékkel fizetendő adó összege mező értéke a Biztosítási pótadóelőleg (az adóév tizenkettedik hónap 10. napjáig) mezőcsoport 5. mezőjében szereplő érték 40 százaléka és ugyanezen mezőcsoport 8. mezőjében szereplő érték együttes összege. A 6. sor adatát ezer forintra kerekítve kell megadni. Ha az adózó a Bevallás jellemzői, javítás (helyesbítés, önellenőrzés) jelölése mezőcsoportban jelölte, hogy a bevallást a biztosítási pótadó-elszámolásról nyújtja be, akkor A biztosítási pótadó csökkentő tételeinek levezetése (Benyújtandó az állami adó- és vámhatósághoz a pótadóelőleg és pótadóelszámoló bevallásokkal egyidejűleg) menü / A biztosítási pótadó csökkentő tételeinek levezetése / Az adóévre vonatkozóan a Biztosítási adóról szóló 2012. évi CII. törvény 5. § (3) bekezdés a) pontja szerinti adómértékkel számított fizetendő adó 40 százaléka és a (3) bekezdés b) pontja szerinti adómértékkel fizetendő adó összege mező értéke a biztosítási pótadó mértéke a 2026-ban kezdődő adóévben mezőcsoport 5. mezőjében szereplő érték 40 százaléka és ugyanezen mezőcsoport 8. mezőjében szereplő érték együttes összege. A 6. sor adatát ezer forintra kerekítve kell megadni. (Hibakód=&lt;M228&gt;)</Msg>
+        </Message>
+        <Message id="128" msgLevel="error">
+            <CalcId>502</CalcId>
+            <Msg>A biztosítási pótadó csökkentő tételeinek levezetése (Benyújtandó az állami adó- és vámhatósághoz a pótadóelőleg és pótadóelszámoló bevallásokkal egyidejűleg) mezőcsoport / A biztosítási pótadó csökkentő tételeinek levezetése / Az állampapír állomány névérték-növekményének 60 százaléka mező értéke "A biztosító állampapír állományának változása" elnevezésű mező értékének 60 %-a. Az 5. sor adatát ezer forintra kerekítve kell megadni. (Hibakód=&lt;M227&gt;)</Msg>
+        </Message>
+        <Message id="129" msgLevel="warning">
+            <CalcId>100009</CalcId>
+            <CalcId>100010</CalcId>
+            <CalcId>100011</CalcId>
+            <CalcId>100012</CalcId>
+            <CalcId>100004</CalcId>
+            <CalcId>100007</CalcId>
+            <CalcId>100008</CalcId>
+            <CalcId>100005</CalcId>
+            <CalcId>100006</CalcId>
+            <Msg>Ellenőrizze, hogy valóban ezer forintban adta meg az adatot! (Hibakód=&lt;m005&gt;)</Msg>
+        </Message>
+        <SearchFieldGroupId>120002</SearchFieldGroupId>
+        <SearchFieldGroupId>120003</SearchFieldGroupId>
+        <SearchFieldGroupId>120038</SearchFieldGroupId>
+        <SearchFieldGroupId>120009</SearchFieldGroupId>
+        <SearchFieldGroupId>120015</SearchFieldGroupId>
+        <SearchFieldGroupId>120016</SearchFieldGroupId>
+        <SearchFieldGroupId>120053</SearchFieldGroupId>
+        <SearchFieldGroupId>120056</SearchFieldGroupId>
+        <SearchFieldGroupId>120058</SearchFieldGroupId>
+        <SearchFieldGroupId>120059</SearchFieldGroupId>
+        <SearchFieldGroupId>120063</SearchFieldGroupId>
+        <SearchFieldGroupId>120018</SearchFieldGroupId>
+        <SearchFieldGroupId>120019</SearchFieldGroupId>
+        <SearchFieldGroupId>120064</SearchFieldGroupId>
+        <SearchFieldGroupId>120065</SearchFieldGroupId>
+        <ValuesList id="-922928315" index="1">
+            <List>H=Adózói javítás (helyesbítés)</List>
+            <List>O=Önellenőrzés</List>
+            <Value>H</Value>
+            <Value>O</Value>
+        </ValuesList>
+        <ValuesList id="-933209287" index="2">
+            <List>A=Átalakulás, egyesülés, szétválás</List>
+            <List>B=EU más tagállamában illetőséggel bíró gazdasági társaságba történő beolvadás</List>
+            <List>D=Kényszertörlési eljárás</List>
+            <List>F=Felszámolás</List>
+            <List>M=Gazdálkodó szervezet megszűnése</List>
+            <List>V=Végelszámolás</List>
+            <List>Z=Üzletvezetés helye belföldről külföldre változik</List>
+            <Value>A</Value>
+            <Value>B</Value>
+            <Value>D</Value>
+            <Value>F</Value>
+            <Value>M</Value>
+            <Value>V</Value>
+            <Value>Z</Value>
+        </ValuesList>
+        <ValuesList id="1290805928" index="3">
+            <List>1=megelőző időszakra vonatkozó bevallás</List>
+            <List>2=eljárás alatti időszakra vonatkozó bevallás</List>
+            <List>3=az eljárást lezáró bevallás</List>
+            <List>4=felszámolását egyezséggel záró</List>
+            <Value>1</Value>
+            <Value>2</Value>
+            <Value>3</Value>
+            <Value>4</Value>
+        </ValuesList>
+        <ValuesList id="-1203541369" index="4">
+            <List>I=Igen</List>
+            <List>N=Nem</List>
+            <Value>I</Value>
+            <Value>N</Value>
+        </ValuesList>
+    </Form>
+</WebUIModel>
